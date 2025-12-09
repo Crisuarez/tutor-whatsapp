@@ -1,0 +1,237 @@
+Ficha
+11 Análisis de datos
+1. Resuelve lo que se pide.
+Contenido curricular indispensable: Usa e interpreta las medidas de tendencia central (moda, media aritmética
+y mediana) y el rango de un conjunto de datos y decide cuál de ellas conviene más en el análisis de los datos en cuestión.
+Se le preguntó a un grupo de 11 personas su edad en años cumplidos. Los
+datos son 25, 19, 22, 18, 22, 24, 30, 18, 25, 33 y 18.
+a) Calcula la media aritmética de las edades.
+b) Calcula la edad mediana.
+c) Determina la moda de las edades.
+2. Haz lo que se indica.
+a) Calcula el rango de las siguientes colecciones de datos.
+• Colección 1: 71.5, 68.9, 76.6, 69.4, 73.9, 56.5, 72.8, 58.3
+Rango:
+• Colección 2: 12, 18, 11, 10, 22, 26, 31, 15, 9
+Rango:
+• Colección 3: 225, 220, 221, 224, 220, 223, 221, 226, 222, 223
+Rango:
+b) ¿En cuál de las colecciones están más concentrados los datos?
+c) ¿Y en cuál están más dispersos?
+3. La tabla contiene información sobre los salarios mensuales (en pesos) de dos
+empresas. Con base en estos, responde y completa la última afirmación.
+Empresa Promedio de salarios Mediana de salarios Moda de salarios
+A 6840 4000 3500
+B 4840 6000 4000
+a) Si solo observaras los promedios salariales, ¿qué conclusión podrías obtener al
+comparar los salarios de las dos empresas?
+b) ¿Cuál es el salario que más trabajadores reciben en la empresa A?
+c) ¿Y en la empresa B?
+d) La mitad de los trabajadores de menos ingresos de la empresa A gana
+o menos, y esa misma mitad en la empresa B gana o menos. 
+89
+Medidas de tendencia central
+Ficha 11
+Las medidas de tendencia central son medidas estadísticas en un conjunto de datos. Se llaman de
+tendencia central porque los datos se agrupan alrededor de estas.
+El representante de un conjunto de datos es un valor que describe a todo el conjunto. Debido a que es
+una cantidad referencial, es posible utilizar varios representantes: el valor mínimo, el valor máximo, la
+moda, la media y la mediana, entre otros.
+La media aritmética o promedio es el resultado de sumar los datos de una colección y dividir el resultado
+entre la cantidad de datos. Algunas de sus características son:
+• Se consideran todos los datos del conjunto, aunque algunos sean cero.
+• Es mayor que el valor mínimo del conjunto y menor que el valor máximo.
+• No se ve afectada por el orden de los datos del conjunto.
+• Los valores muy grandes hacen que la media aumente, y los valores muy pequeños hacen que
+disminuya.
+Una vez ordenados los datos de menor a mayor, la mediana es el dato que se ubica a la mitad (número
+impar de datos) o el promedio de los dos valores intermedios (número par de datos). Algunas de sus
+características son:
+• Divide al conjunto de datos en dos partes iguales. La mitad de los datos son menores o iguales a
+esta y la otra mitad, mayores o iguales a ella.
+• Si los datos del conjunto son iguales, la mediana es igual que estos.
+• Cuando un dato o unos pocos datos se alejan mucho del valor de los demás, el promedio se altera
+y la mediana es más representativa de los datos.
+• Puede ser un valor distinto de los datos del conjunto.
+La moda es el dato que más se repite en un conjunto de datos. Cuando un valor se repite muchas veces
+en los datos, entonces la moda suele ser más representativa de la colección.
+1. Sigue las indicaciones y responde.
+¿Cuál es el peso promedio de las alumnas de primero?
+b) Ordena los siguientes datos de menor a mayor.
+17, 12, 13, 19, 10, 17, 12, 15, 14, 13
+a) En la campaña para el cuidado de la salud se registró el peso, en kilogramos,
+de 15 alumnas de primero de secundaria:
+d) En los datos que aparecen a continuación, ¿cuántas modas hay?
+¿Cuáles son?
+245, 239, 235, 220, 242, 235, 228, 245, 237, 239
+48, 47, 46, 45, 45, 49, 50, 49, 45, 44, 46, 48, 49, 48, 46.
+Determina la mediana de los datos anteriores.
+c) ¿Cuál es la moda de los siguientes datos?
+1.5, 2.1, 2.3, 1.9, 1.5, 1.8, 2.0, 1.5, 2.3, 1.9
+Aprende
+en casa
+bit.ly/3PXFgXB
+90
+Ficha 11
+2. Lee y contesta.
+a) Calcula el promedio y la mediana de los siguientes datos: 11, 8, 15, 12, 7 y 13.
+Promedio: Mediana:
+b) ¿Crees que el promedio es un buen representante de los datos?
+¿Y la mediana es buen representante?
+c) Ahora calcula el promedio y la mediana de estos datos en los que se modificó
+solamente el último valor de los datos anteriores: 11, 8, 15, 12, 7 y 150.
+Promedio: Mediana:
+d) ¿El nuevo promedio obtenido se parece a los cinco datos menores?
+¿Se parece al dato más grande?
+e) ¿Cuál de las medidas te parece mejor representante de la segunda colección de
+datos: el promedio o la mediana?
+f) Calcula el promedio y la moda de los siguientes datos: 7, 10, 10, 10, 11 y 30.
+Promedio: Moda:
+g) ¿Cuál de las medidas te parece mejor representante de la mayoría de los datos
+de esta última colección: el promedio o la moda?
+3. Se les preguntó a 10 personas acerca del salario mensual que perciben y se
+obtuvieron los siguientes datos:
+$10000, $3000, $3000, $4000, $5000, $6000, $50000,
+$3000, $2000,$5000.
+a) Se llama valor atípico o extremo al dato que se distancia de los otros.
+¿Cuál de estos salarios es un dato atípico o extremo?
+b) Calcula el salario promedio mensual de estas 10 personas.
+c) ¿Cuántas personas perciben un sueldo mensual por debajo de la media?
+d) ¿Es la media representativa de los datos? Argumenta por qué.
+e) Ordena los sueldos de estas 10 personas de menor a mayor:
+f) Subraya los dos datos centrales y obtén el promedio de estos. Calcula la mediana
+de los salarios mensuales.
+g) ¿Cuál es la moda de los salarios mensuales para las personas encuestadas?
+h) ¿Cuál medida de tendencia central consideras que representa, de manera
+realista, el salario de las 10 personas encuestadas? Explica tu respuesta. 
+91
+Ficha 11
+Interpretación del rango
+El rango es una medida de dispersión que se define como la diferencia entre el valor máximo y el valor
+mínimo de un conjunto de datos.
+Cuando el rango de una colección es pequeño significa que los datos están cerca unos de otros y se dice
+que la colección está concentrada. Cuando el rango es grande, significa que el dato menor está muy
+alejado del dato mayor y se dice que la colección está dispersa.
+1. Resuelve los problemas.
+a) El gasto de luz mensual, en pesos, de 30 familias elegidas al azar es:
+220, 540, 320, 760, 870, 940, 450, 320, 520, 420, 110, 320, 320, 530, 420,
+430, 430, 650, 840, 420, 320, 220, 790, 950, 340, 540, 1100, 350, 820, 120.
+• Calcula la media, la mediana, la moda y el rango de dispersión de los
+datos.
+• ¿Los datos están poco o bastante dispersos?
+• ¿Cuántos datos hay antes y después de la media aritmética o
+promedio?
+• Si tuvieras que elegir un valor que represente al conjunto de los datos,
+¿elegirías la media aritmética o el promedio? ¿Por qué?
+b) En una báscula de la escuela, seis alumnos pesaron el mismo objeto y
+obtuvieron las siguientes medidas en gramos: 14.9, 15.1, 15.2, 14.7, 7.8 y 14.9.
+¿Todos los pesos obtenidos son parecidos? ¿Cuál de las tres
+medidas de tendencia central usarías para obtener una estimación del peso real
+del objeto? Explica por qué.
+Entra al sitio bit.ly/3oPaggg y explóralo. Aquí podrás realizar más actividades
+sobre la modelación e interpretación de las medidas de tendencia central.
+Quiero saber más
+Para profundizar en este aprendizaje, puedes consultar:
+Matemáticas 1. Espiral del Saber, Editorial Santillana, páginas 258 a 263
+Matemáticas 1. Fortaleza Académica, Editorial Santillana, páginas 182 a 187
+Matemáticas 1. Espacios Creativos, Editorial Santillana, páginas 176 a 181 y 256 a 261
+Aprende
+en casa
+bit.ly/3oSd8JA
+
+
+
+EJERCICIOS DE MEDIDAS DE TENDENCIA CENTRAL
+
+1. Calcular la media aritmética, la mediana y la moda de la siguiente serie de números:
+5, 3, 6, 5, 4, 5, 2, 8, 6, 5, 4, 8, 3, 4, 5, 4, 8, 2, 5, 4.
+
+2. Las puntuaciones obtenidas por un grupo en una prueba han sido:
+15, 13, 16, 15, 19, 18, 15, 14, 18.
+Calcular la moda, la mediana y la media aritmética.
+
+3. El número de estrellas de los hoteles de una ciudad viene dado por la siguiente serie:
+3, 3, 4, 3, 4, 3, 1, 3, 4, 3, 3, 3, 2, 1, 3, 3, 3, 2, 3, 2, 2, 3, 3, 3.
+Hallar la moda, la mediana y la media aritmética.
+
+4. Las calificaciones de 36 alumnos en Matemáticas han sido:
+5, 2, 4, 9, 7, 4, 5, 6, 5, 7, 7, 5, 5, 8, 2, 10, 5, 6, 10, 4, 7, 6, 7, 3,
+5, 6, 9, 6, 1, 4, 6, 3, 5, 5, 6, 7.
+Calcular la moda, la mediana y la media aritmética.
+
+5. En un asilo de ancianos se tomaron las edades de los envejecientes que pueden caminar sin dificultades:
+69, 73, 65, 70, 71, 74, 65, 69, 60, 62.
+Buscar la media, la mediana y la moda.
+
+6. Notas de 11 alumnos en un examen de matemática:
+10, 12, 09, 12, 08, 14, 12, 10, 11, 12, 08.
+
+A) ¿Cuál es la moda?
+a) 8   b) 10   c) 11   d) 12   e) 9
+
+B) ¿Cuál es la mediana?
+a) 9   b) 10.5   c) 10   d) 11   e) 12
+
+C) Se elimina la mayor nota. ¿Cuál es la mediana de las notas restantes?
+
+D) Calcular la media aritmética.
+
+Edades de 20 alumnos de la I.E. Rogelio Velásquez:
+16, 18, 20, 21, 19, 19, 20, 18, 17, 18,
+21, 16, 21, 19, 16, 16, 17, 18, 16, 18.
+
+La moda es:
+A) Unimodal
+B) Bimodal
+C) Amodal
+D) Trimodal
+E) Multimodal
+
+
+EJERCICIOS RESUELTOS
+
+1. Serie ordenada:
+2, 2, 3, 3, 4, 4, 4, 4, 4, 5, 5, 5, 5, 5, 5, 6, 6, 8, 8, 8.
+Moda = 5
+Mediana = 5
+Media = 99 / 20 = 4.95
+
+2. Serie ordenada:
+13, 14, 15, 15, 15, 16, 18, 18, 19.
+Moda = 15
+Mediana = 15
+Media = 143 / 9 = 15.88
+
+3. Serie ordenada:
+1, 1, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3,
+3, 3, 3, 3, 3, 3, 3, 3, 3, 4, 4, 4.
+Moda = 3
+Mediana = 3
+Media = 67 / 24 = 2.79
+
+4. Serie ordenada:
+1, 2, 2, 3, 3, 4, 4, 4, 4, 5, 5, 5, 5, 5, 5, 5, 5, 5,
+6, 6, 6, 6, 6, 6, 6, 7, 7, 7, 7, 7, 7, 8, 9, 9, 10, 10.
+Moda = 5
+Mediana = 5.5
+Media = 205 / 36 = 5.69
+
+5. Edades ordenadas:
+60, 62, 65, 65, 69, 69, 70, 71, 73, 74.
+Media = 67.8
+Mediana = 69
+Moda = 65 y 69
+
+6. Notas ordenadas:
+08, 08, 09, 10, 10, 11, 12, 12, 12, 12, 14.
+Moda = 12
+Mediana = 11
+Sin la mayor nota:
+Mediana = (10 + 11) / 2 = 10.5
+Media = 118 / 11 = 10.72
+
+Edades ordenadas:
+16, 16, 16, 16, 16, 17, 17, 18, 18, 18,
+18, 18, 19, 19, 19, 20, 20, 21, 21, 21.
+Moda = 16 y 18
+Tipo de moda: BIMODAL

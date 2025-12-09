@@ -1,0 +1,3281 @@
+Medidas tendencia central (MTC) 
+Contenido 
+Introducción 
+Media 
+datos no agrupados 
+datos agrupados 
+Otras medias: ponderal, geométrica, armónica y cuadrática 
+Mediana 
+datos no agrupados 
+datos agrupados 
+Moda 
+datos no agrupados 
+datos agrupados 
+Percentiles 
+La característica más importante que describe o resume un 
+grupo de datos es su posición. 
+Los conjuntos de datos muestran una tendencia definida a 
+agruparse o resumirse en torno a cierto punto, por lo que 
+para cualquier conjunto particular de datos, es posible 
+seleccionar un valor típico para describir, representar o 
+resumir todo el conjunto de datos.  
+De acuerdo a la organización de los datos hay dos formas de 
+estimar este tipo de medidas ya sea para datos no agrupados 
+o agrupados 
+Posición ó localización 
+Propiedades deseables 
+Definida objetivamente a partir de los datos de la serie. 
+Que dependa de todas las observaciones. 
+De significado sencillo y fácil de entender. 
+De cálculo rápido y fácil. 
+Poco sensible a las fluctuaciones del muestreo (valor 
+parecido al de la población) 
+Adecuado a cálculos algebraicos posteriores. 
+Objetivo  
+El objetivo es resumir en un solo punto 
+numérico la posición o localización de los 
+datos que estamos analizando en la 
+distribución. 
+Se llaman MTC debido a que se ha procedido 
+a escoger como valores típicos o medidas de 
+posición a aquellos que están situados en la 
+parte central de la distribución, por eso reciben 
+el nombre de medidas de tendencia central. 
+Media aritmética o promedio 
+Es la medida más común de localización y representa el 
+centro de un grupo de datos. 
+El valor obtenido es más preciso que la precisión asociada 
+con cada observación por lo cual siempre se representa con 
+un dígito más que los utilizados en la medición 
+Media 
+X 
+Procedimiento de cálculo: 
+Paso 1. Se suman los datos individuales desde 1 hasta n o 
+N 
+Paso 2.Se divide el tamaño de la muestra o la población 
+Datos no agrupados 
+1
+n
+i
+i
+X
+X
+n
+
+
+1
+N
+i
+i
+X
+N
+
+
+
+ 
+µ x 
+Ejemplo 
+Datos no agrupados 
+Ingresos mensuales en dólares  
+1000 
+1110 
+1010 
+1070 
+1030 
+1000 
+1150 
+990 
+1090 
+1080 
+1150 
+1200 
+1050 
+1030 
+1120 
+1050 
+1030 
+1150 
+1230 
+1170 
+1180 
+1110 
+1160 
+1100 
+1100 
+1060 
+1130 
+1105 
+935 
+1210 
+30
+1
+1000
+1150
+1050
+1230
+1100
+1110
+990
+1030
+1170
+1210
+30
+30
+32800
+1.093,33
+30
+i
+i
+X
+X
+X
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Paso 1. Definir las clases y determinar el punto medio de 
+cada una 
+Paso 2. Determinar la frecuencia  absoluta de cada clase 
+ 
+Xk= punto medio de la clase 
+nk = frecuencia de la clase k 
+n= tamaño de la muestra 
+Datos agrupados 
+Procedimiento de cálculo: 
+x =  ∑  Xk * nk 
+                  n 
+Ejemplo 
+Limites 
+reales de 
+clase 
+Li              Ls 
+MARCA 
+DE CLASE 
+Xk 
+ 
+FRECUENCIA 
+ABSOLUTA 
+nk  
+FRECUENCIA 
+ABSOLUTA 
+ACUMULADA 
+Nk 
+FRECUENCIA 
+RELATIVA 
+nk /n 
+FRECUENCIA 
+RELATIVA 
+ACUMULADA 
+Nk /n 
+930  -   980] 
+955 
+1 
+1 
+1/30 
+1/30 
+980   -  1030 
+1005 
+7 
+8 
+7/30 
+8/30 
+1030  - 1080 
+1055 
+5 
+13 
+5/30 
+13/30 
+1080  - 1130 
+1105 
+8 
+21 
+8/30 
+21/30 
+1130  -  1180 
+1155 
+6 
+27 
+6/30 
+27/30 
+1180  -  1230 
+1205 
+3 
+30 
+3/30 
+30/30=1 
+ 
+30 
+30/30=1 
+Datos agrupados 
+Datos agrupados 
+Calcular la media aritmética 
+X  = (955*1) + (1005*7) + (1055*5) + (1105*8) + (1155*6) + (1205*3) 
+30 
+X = 1088,33 
+ 
+La media aritmética es 1088,33  
+ 
+  
+Mediana (Me) 
+La mediana Me de un conjunto de datos 
+x1,x2,,xn, es el valor xi que se encuentra en 
+el punto medio o centro, cuando se ordenan 
+los valores de menor a mayor.  
+La interpretación geométrica de la mediana, 
+es que es el valor que divide un histograma en 
+dos partes iguales. 
+ 
+Procedimiento de cálculo: 
+Paso 1.- Ordenar de menor a mayor los 
+valores xi del conjunto de datos 
+individuales, i = 1,2,…,n 
+Paso 2.- Identificar si n es impar o par                 
+Datos no agrupados 
+( /2)
+( /2 1)
+2
+n
+n
+x
+x
+
+
+([
+1])/2)
+n
+x
+
+x 
+impar 
+par 
+Mediana 
+Ejemplo 
+Encontrar la mediana del siguiente conjunto de datos que 
+corresponden al tiempo en segundos, requerido por una cajera 
+para marcar la compra de artículos en un supermercado que 
+utiliza verificadores automáticos 
+   { 10, 15, 62, 53, 11, 38, 75, 112, 40, 22, 57 }. 
+Paso 1:  Ordenar el conjunto de datos: 
+    { 10, 11, 15, 22, 38, 40, 53, 57, 62, 75, 112 }. 
+Paso 2:  Identificar n = 11,   impar 
+ 
+Datos no agrupados 
+Mediana 
+Paso 3:  Como n =11 es impar,  la mediana Me es: 
+  { 10, 11, 15, 22, 38, 40, 53, 57, 62, 75, 112 }.      Datos 
+     1    2    3   4     5    6    7    8    9   10    11           Indice 
+1
+2
+1
+6
+2
+6
+1
+11
+1
+12
+6
+2
+2
+2
+40
+40
+n
+n
+m
+x
+n
+x
+x
+m
+x
+
+
+
+
+
+
+
+
+
+
+
+
+Datos no agrupados 
+Mediana 
+Procedimiento de  
+localización y cálculo: 
+En el caso de que los datos estén agrupados, se  obtiene 
+primero la clase de la mediana 
+ 
+ 
+La clase de la mediana se define como la primera clase 
+que aparece en la tabla, para la cual la frecuencia 
+acumulada, Nk, sea igual o mayor  a la mitad de la suma de 
+todas las frecuencias absolutas, esto es: 
+ 
+Datos agrupados 
+Mediana 
+Paso 1.- Obtener la Clase de la Mediana, es decir, el primer 
+intervalo que cumpla la condición: 
+ 
+  
+ 
+ 
+donde    n -  es el número total de datos del conjunto 
+              k -  es el número del intervalo de clase que cumple la  
+                    condición,  j = 1, 2,…,k 
+              Nk- es la frecuencia acumulada del intervalo de clase k 
+2
+j
+n
+F 
+Datos agrupados 
+Nk 
+Paso 2.- Calcular la mediana con la siguiente ecuación: 
+ 
+Me = Li  + [ (n/2)  -  Nk-1  ] * i 
+                           nk 
+Donde: 
+Li = Límite inferior del intervalo que corresponde a la clase mediana. 
+n    = Total de datos 
+Nk-1  = Frecuencia acumulada de la clase anterior a la clase donde esta la mediana 
+nk    =  Frecuencia absoluta donde esta la mediana. 
+i   =  Tamaño del intervalo de clase (amplitud o distancia del intervalo) 
+ 
+Datos agrupados 
+Datos agrupados 
+Ejemplo 
+Limites 
+reales de 
+clase 
+Li              Ls 
+MARCA 
+DE CLASE 
+Xk 
+ 
+FRECUENCIA 
+ABSOLUTA 
+nk  
+FRECUENCIA 
+ABSOLUTA 
+ACUMULADA 
+Nk 
+FRECUENCIA 
+RELATIVA 
+nk /n 
+FRECUENCIA 
+RELATIVA 
+ACUMULADA 
+Nk /n 
+930  -   980] 
+955 
+1 
+1 
+0,033 
+0,033 
+980   -  1030 
+1005 
+7 
+8 
+0,233 
+0,266 
+1030  - 1080 
+1055 
+5 
+13 
+0,166 
+0,432 
+1080  - 1130 
+1105 
+8 
+21 
+0,266 
+0,698 
+1130  -  1180 
+1155 
+6 
+27 
+0,200 
+0,898 
+1180  -  1230 
+1205 
+3 
+30 
+0,100 
+0,998 
+ 
+30 
+0,998 
+Me 
+Paso 1.- Obtener la Clase de la Mediana 
+                   n = 30   y   n/2  = 15,      
+                   k =  6 intervalos de clase 
+En el 4 intervalo se cumple que: 
+                   F4 = 21  15.   
+ 
+Por tanto el cuarto intervalo se identificará como la clase mediana, 
+esto es: 
+    [1080, 1130]  es el intervalo de clase. 
+F4 = 21 
+  
+Datos agrupados 
+     
+ Paso 2.- Calcular la mediana: 
+ 
+Li = 1080     Limite inferior de la clase de la 
+mediana 
+ n =  30           Datos u observaciones 
+ n/2 = 15         Datos u observaciones 
+ Nk   = N3 = 13  Frec.acumul.absol anterior 
+ nk   = n4   =   8  Frec. Absoluta de la clase 
+de la mediana 
+i    = Lsup – Linf = 50  
+No
+. 
+ Limite 
+real clase 
+nk 
+Nk 
+3 
+(1030,1080] 
+5 
+13 
+4 
+(1080,1130] 
+8 
+21 
+Datos agrupados 
+Me = 1080 + [ 15 – 13 ]    * 50 
+                              8 
+ 
+Me = 1080 + 12,50 
+ 
+Me = 1092,50 
+ 
+La interpretación de este valor, es 
+que la mitad de las familias 
+entrevistadas ganan menos de 
+1.092,50 dólares. 
+Moda (Mo) 
+Es la observación que se presenta con mayor 
+frecuencia en la muestra o población 
+Si los datos tienen una sola moda son unimodales, 
+si tienen 2 son bimodales y así sucesivamente 
+No son comparables en su totalidad los resultados 
+obtenidos entre datos individuales y agrupados 
+ 
+Paso 1. Ordenar los datos en forma ascendente 
+Paso 2. Identificar el o los datos con mayor frecuencia 
+Datos no agrupados 
+Procedimiento de cálculo: 
+Ejemplo 
+En el conjunto de datos dados para medir el ingreso promedio 
+anual de las familias que habitan en un determinado sector, se 
+tiene: 
+{ 935, 990, 1000, 1000, 1010, 1030, 1030, 1030, 1050, 1050, 1060, 1070, 
+1080, 1090, 1100, 1100, 1105, 1110, 1110, 1120, 1130, 1150, 1150, 1150, 
+1160, 1170, 1180, 1200, 1210, 1230 } 
+En este conjunto hay dos valores que aparecen más veces :   
+1030 ( 3 veces)  
+1150 ( 3 veces) 
+por tanto la moda es = 1030 y 1150 
+y en este caso se dice que el conjunto de datos es bimodal 
+ 
+Datos no agrupados 
+Moda 
+Procedimiento de cálculo: 
+Paso 1. La Moda estará representada por la clase que posee la más alta 
+frecuencia, denominándose clase modal.  
+Paso 2. El cálculo de la Moda se obtiene con la siguiente expresión: 
+ 
+ 
+ 
+ 
+Donde: 
+Li= Límite inferior del intervalo de clase,  la clase modal. 
+d1 = diferencia de la frecuencia de la clase modal y la clase anterior a la 
+clase modal 
+d2 = diferencia de la frecuencia de la clase modal y la frecuencia posterior 
+a la clase modal 
+i = Tamaño del intervalo de clase. 
+Datos agrupados
+Moda 
+Mo = Li +   [     d1     ]  *i 
+                      d1 + d2 
+Ejemplo 
+Calcular la moda  del ingreso promedio mensual de las 
+familias que habitan en un determinado sector 
+ 
+Intervalo de clase modal: el 4,  (1080 – 1130)  ya que 
+n4 =  8   (la mayor frecuencia absoluta de la tabla) 
+Li = 1080 dólares 
+d1 =  n4 – n3 = 8 - 5 = 3  
+d2 =  n4 – n5 = 8 - 6 = 2  
+i   = 50  
+No. 
+Limite clase  
+nk 
+Nk 
+3 
+1030     1080 
+5 
+13 
+4 
+1080     1130 
+8 
+21 
+5 
+1130     1180 
+6 
+27 
+Datos agrupados 
+Moda 
+Sustituyendo los datos: 
+ 
+Respuesta/  
+Este valor de $ 1.110,0 se interpreta como el ingreso familiar que 
+con más frecuencia se da. 
+Datos agrupados 
+Mo = Li + [     d1     ]  *i  = 1080 +  3   * 50 = 1110, 0    
+                      d1 + d2                                        3+2 
+Moda 
+Si las medidas de tendencia central se presentan en el 
+siguiente orden de magnitud: 
+ 
+       Moda < Mediana < Media    o     
+       Media < Mediana < Moda 
+Se dice que el polígono de frecuencias (histograma) es 
+asimétrico, lo que indica que lo los datos se encuentran 
+distribuidos con algún grado de tendencia   
+Relación entre la Media, Mediana y Moda 
+Situaciones de Simetría 
+Curva sesgada a la derecha o 
+con sesgo positivo: 
+ 
+Moda < Mediana < Media 
+ 
+en este caso la mayoría de las 
+observaciones se  encuentran 
+por debajo  de la Media. 
+SESGADA HACIA LA DERECHA 
+Asimétrica Positiva 
+ 
+ 
+ 
+Moda < Mediana < Media 
+ 
+Curva sesgada a la izquierda o 
+con sesgo negativo: 
+ 
+Media < Mediana < Moda 
+ 
+en este caso la mayoría de las 
+observaciones 
+se 
+encuentran 
+por arriba de la Media 
+SESGADA HACIA LA DERECHA 
+SESGADA A LA IZQUIERDA 
+Asimétrica Negativa 
+Media < Mediana < Moda 
+ 
+ 
+ 
+Curvas Simétricas o Normales 
+Si la Media, Moda y Mediana son iguales, esto es,  
+Media = Mediana = Moda 
+se dice que los datos se distribuyen simétricamente.  
+Promedio 
+Mediana 
+Moda 
+Simétrica  
+En el ejemplo de los ingresos por familia el resumen de los 
+resultados  en dólares es: 
+ 
+• Media = 1.093,33  
+• Mediana = 1.100,0 
+• Moda = 1.030,0 y 1.150,0 (bimodal) 
+ 
+Por tanto: Moda < Media < Mediana  y el sesgo que presenta es a 
+la izquierda 
+Resumen 
+Percentiles 
+Cuando un conjunto ordenado de datos se divide en 100 
+partes, los puntos de división reciben el nombre de 
+percentiles 
+Un valor  tal que, cuando menos, p por ciento de los 
+elementos son menores que o iguales a ese valor, y al 
+menos (100-p) por ciento de los elementos tiene valor 
+mayor que o igual a ese valor. El 50 percentil es la 
+mediana 
+Los cuartiles corresponden a los percentiles 25, 50 y 75. Se 
+pueden usar para dividir al conjunto de datos en cuatro 
+partes, donde cada una contiene aproximadamente el 25% 
+de los datos 
+ 
+Procedimiento de cálculo: 
+Paso 1. Ordenar los datos de manera ascendente 
+Paso 2. Calcular un índice i, en donde p es el percentil de 
+interés y n es la cantidad de elementos 
+ 
+ 
+ 
+Paso 3. 
+Si i no es entero, se redondea. El valor entero 
+inmediatamente superior que i indica la posición del p-
+ésimo percentil 
+Si i es entero, el p-ésimo percentil es el promedio de los 
+valores de los datos ubicados en los lugares i e i+1 
+ 
+100
+p
+i
+n
+
+
+
+
+
+
+Datos no agrupados 
+Ejemplo 
+Determinar el 85º percentil de los dato adjuntos 
+Paso 1. 2210, 2255, 2350, 2380, 2390, 2420, 2440, 2450, 2550, 
+2630, 2825 
+Paso 2.  
+ 
+ 
+ 
+Paso 3. Como i no es entero, redondeamos. El lugar del 85º es el 
+siguiente mayo que 10.2, o sea 11 es decir 2630 
+ 
+85
+12 10.2
+100
+i
+
+
+
+
+
+
+
+
+
+Datos no agrupados 
+Procedimiento de cálculo 
+Paso 1. Ordenar las clases y determinar las frecuencias 
+porcentuales por clase y acumulativa 
+Paso 2. Utilizar la fórmula descrita 
+ 
+ 
+ 
+ 
+Donde: 
+Li : Límite inferior percentil de interés 
+m   : Percentil de interés 
+Nk-1 : Frec. Absoluta acumulada  de la clase anterior a la  clase percentil  interés 
+i  
+: Amplitud de clase 
+nk : Frecuencia Absoluta de la clase del  percentil de interés 
+n : Tamaño de la muestra 
+Datos agrupados 
+Pm = Li   + [ (m/100) n – Nk-1  ] * i 
+                                  nk  
+ 
+ 
+ 
+1 
+ 
+ 
+ 
+ 
+ 
+UNIDAD III 
+MEDIDAS DE TENDENCIA CENTRAL 
+ 
+ 
+ 
+ 
+ISC. Claudia García Pérez 
+ 
+ 
+ 
+ 
+ 
+2 
+ 
+PRESENTACIÓN 
+ 
+La representación gráfica de los datos permite realizar una descripción visual de 
+manera general de los datos obtenidos pero no para el tratamiento matemático 
+para llevar a cabo un análisis estadístico. Por esta razón los especialistas o 
+expertos en estadística utilizan las medidas de tendencia central a partir de los 
+datos muestrales para hacer una imagen mental de los datos y las inferencias 
+acerca de las características de la población. 
+ 
+Existen diversas medidas descriptivas numéricas que permiten realizar un análisis 
+y descripción de un conjunto de datos que fue obtenido y organizado previamente.  
+Una de dichas medidas es la medida de tendencia central, en donde los datos se 
+condensan en un  solo valor central alrededor del cual todos los datos muestra les 
+distribuyen. 
+ 
+Existen diferentes tipos de medidas de tendencia central las cuales son: media 
+aritmética, mediana, moda, entre otras.  A continuación se verá más a detalle cada 
+una de ellas en datos agrupados y con datos no agrupados, así como los 
+percentiles, cuartiles y deciles. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+3 
+ 
+DESARROLLO 
+DEFINICIÓN DE MEDIDA DE TENDENCIA CENTRAL 
+Según (Chao, 1997), los datos obtenidos pueden condensarse en un solo valor 
+central alrededor del cual todos los datos muestrales se distribuyen. 
+Según (Spiegel, 1991), es un valor típico o representativo de un conjunto de datos 
+que suele situarse hacia el centro del conjunto de datos ordenados por magnitud. 
+ 
+TIPOS DE MEDIDAS DE TENDENCIA CENTRAL 
+Los tipos más comunes son: 
+ Media aritmética o media 
+ Mediana 
+ Moda 
+ Media geométrica 
+ Media armónica 
+ 
+MEDIA ARITMETICA 
+Es una medida de localización central. 
+Datos no agrupados 
+Es la suma de los valores de todas las observaciones divididas entre el número de 
+observaciones realizadas. Su fórmula es: 
+ 
+ 
+ 
+ 
+4 
+ 
+ 
+Fórmula 1. Media aritmética. Datos No Agrupados 
+ 
+Donde: 
+∑
+ݔ௜
+௡
+௜ୀଵ
+= sumatoria del valor x1, x2, x3,…, xi 
+n = número de observaciones 
+ 
+Datos agrupados 
+Los datos obtenidos normalmente se organizan en distribución de frecuencias. Es 
+el producto de cada valor diferente por el número de veces que ha ocurrido y 
+sumando después los productos así obtenidos. Su fórmula es: 
+ܺൌ 
+∑
+௫ೕிோሺ௫ೕሻ
+೘
+ೕసభ
+௡
+ 
+Fórmula 2. Media aritmética. Datos Agrupados
+ 
+ 
+Donde: 
+∑
+ݔ௝
+௠
+௝ୀଵ
+ = sumatoria del valor x1, x2, x3,…, xj. (x se emplea para designar a los 
+distintos valores). 
+FR(x
+j
+) = número de veces que cada x ha ocurrido o frecuencia de x 
+n = número de observaciones 
+ 
+ 
+ 
+5 
+ 
+Tanto el subíndice j como i, indica un número de conteo para identificar cada valor 
+distinto o punto medio de clase y m designa al número total de distintos valores o 
+clases. 
+Cuando se utilizan datos agrupados para calcular la media, los puntos medios de 
+las diferentes clases se consideran como los distintos valores denotados mediante 
+x. 
+ 
+Propiedades de la media 
+1. La suma algebraica de las desviaciones de un conjunto de números 
+respecto de su media aritmética es cero. 
+Ejemplo: las desviaciones de los números 8, 3, 5, 12 y 10 respecto de su 
+media aritmética 7.6 son 8 – 7.6, 3 – 7.6, 5 – 7.6, 12 – 7.6 y 10 – 7.6, o sea 
+0.4, -4.6, -2.6, 4.4 y 2.4, con suma algebraica 0.4 - 4.6 – 2.6 + 4.4 +2.4 = 0. 
+2. La suma de los cuadrados de las desviaciones de un conjunto de números 
+xj respecto de un cierto número a es mínima si y sólo si a = X. 
+3. Si f1 números tienen media m1, f2 números tiene media m2, …, fk números 
+tienen media mk, entonces la media de todos los números es 
+ݔൌ
+௙భ௠భା௙మ௠మାڮା௙ೖ௠ೖ
+௙భା௙మାڮା௙ೖ
+ 
+Fórmula 3. Propiedades de la media. Propiedad 3 
+ 
+es decir, una media aritmética ponderada de todas las medias. 
+4. Si A es una media aritmética supuesta o conjeturada (que puede ser 
+cualquier número) y si dj = xj – A son las desviaciones de xj respecto de A, 
+tenemos: 
+ 
+ 
+ 
+ 
+6 
+ 
+ 
+ݔൌܣ൅
+∑
+ௗೕ
+೙
+ೕసభ
+௡
+ 
+Fórmula 4.Propiedades de la media. Propiedad 4 
+ݔൌ
+∑
+௙ೕௗೕ
+ೖ
+ೕసభ
+∑
+௙ೕ
+ೖ
+ೕసభ
+ 
+Fórmula 5. Propiedades de la media. Propiedad 4 
+ 
+MEDIANA 
+Es el valor que queda en la parte central de un grupo de observaciones arregladas 
+en orden de magnitud. 
+Datos no agrupados 
+Es el valor intermedio cuando los valores de los datos se ordenan en forma 
+ascendente. La definición queda así: 
+Ordene los datos en orden ascendente (de menor a mayor) 
+a) Para un número impar de observaciones, la mediana es el valor intermedio. 
+b) Para un número par de observaciones, la mediana es el promedio de los 
+dos valores intermedios. 
+ 
+Datos agrupados 
+Cuando los datos se han organizado en una distribución de frecuencias, la 
+mediana (MD) es el conjunto de n observaciones que se determina mediante la 
+fórmula: 
+ 
+ 
+ 
+7 
+ 
+ 
+ܯܦൌ ܮ௠൅ 
+௡
+ଶെܥܨሺݔ௠ିଵሻ
+ܨܴሺݔ௠ሻ
+ሺݓሻ 
+Fórmula 6. Mediana. Datos Agrupados 
+ 
+Donde: 
+ܥܨሺݔ௠ିଵሻ = frecuencia acumulada antes del límite inferior de la clase mediana. (La 
+clase mediana es la clase que contiene a la mediana) 
+ܨܴሺݔ௠ሻ = frecuencia de la clase mediana 
+ܮ௠ = límite inferior de la clase mediana 
+ݓ = ancho del intervalo de la clase 
+n = número de datos (frecuencia total) 
+ 
+MODA 
+Valor o clase que tiene la mayor frecuencia en un conjunto de observaciones. La 
+moda puede no existir o no ser única en caso de que exista. 
+Una distribución con moda única se dice unimodal. Si los datos tienen 
+exactamente dos modas, se dice que son datos bimodales; si tienen más de dos 
+modas, son multimodales. 
+Datos no agrupados 
+Valor que ocurre con mayor frecuencia en un conjunto de datos. 
+ 
+ 
+ 
+8 
+ 
+ 
+Datos agrupados 
+La moda puede deducirse de una distribución de frecuencias o de un histograma a 
+partir de la siguiente fórmula: 
+ 
+ܯ݋݀ܽൌܮଵ൅ ൬
+∆ଵ
+∆ଵ൅ ∆ଶ
+൰ܿ 
+Fórmula 7. Moda. Datos Agrupados 
+ 
+Donde: 
+ܮଵ = límite inferior de la clase modal (clase que contiene a la moda) 
+∆ଵ = exceso de la frecuencia modal sobre la de la clase inferior inmediata 
+∆ଶ = exceso de la frecuencia modal sobre la clase superior inmediata 
+ܿ = ancho del intervalo de clase modal 
+ 
+RELACIÓN EMPÍRICA ENTRE MEDIA, MEDIANA Y MODA 
+Para curvas de frecuencia unimodales que sean poco asimétricas se tiene la 
+siguiente relación empírica: 
+Media – Moda = 3(media – mediana) 
+Fórmula 8. Relación empírica entre media, mediana y moda 
+ 
+ 
+ 
+ 
+9 
+ 
+ 
+Las siguientes figuras indican las posiciones relativas de la media, la mediana y la 
+moda para curvas de frecuencia asimétricas a derecha e izquierda, 
+respectivamente. Para curvas simétricas, los tres valores coinciden. 
+ 
+ 
+MEDIA GEOMETRICA 
+Es la raíz n-ésima del producto de un conjunto de n números positivos x1, x2, x3,…, 
+xn. 
+ܩൌ  ඥݔଵݔଶݔଷ… ݔ௡
+೙
+ 
+Fórmula 9. Media Geométrica 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+10 
+ 
+ 
+MEDIA ARMONICA 
+Es el recíproco de la media aritmética de los recíprocos de un conjunto de 
+números x1, x2, x3,…, xn. 
+ܪൌ  ݊
+∑ଵ
+௫
+ 
+Fórmula 10. Media Armónica 
+ 
+CUARTILES, DECILES Y PERCENTILES 
+Si un conjunto de datos está ordenado por magnitud, el valor central (o la media 
+de los dos centrales) que divide al conjunto en dos mitades, es la mediana.  
+Aquellos valores que dividen al conjunto en cuatro partes iguales denotados como 
+Q1, Q2, Q3 se llaman primer, segundo y tercer cuartiles, respectivamente. El Q2 
+coincide con la mediana. 
+Los valores que dividen a los datos en 10 partes iguales se llaman deciles y se 
+denotan como D1, D2, …, D9. 
+Los valores que dividen a los datos en 100 partes iguales se llaman percentiles y 
+se denotan por P1, P2, …, P99. 
+El 5º decil y el 50º percentil coinciden con la mediana. Los 25º y 75º percentiles 
+coinciden con el primer y tercer cuartiles. 
+ 
+ 
+ 
+ 
+ 
+11 
+ 
+ 
+Para calcular el p-ésimo percentil se aplica el siguiente método: 
+Paso 1 
+Ordene los datos de manera ascendente 
+ 
+Paso 2 
+Calcule un índice i 
+݅ൌቀ݌
+100ቁ݊ 
+Donde: 
+ 
+p = es el percentil de interés 
+n = es la cantidad de observaciones 
+ 
+Paso 3 
+a) Si i no es entero, se redondea. El valor entero inmediato mayor 
+que i indica la posición del p-ésimo percentil. 
+b) Si i sí es entero, el p-ésimo percentil es el promedio de los 
+valores de los datos ubicados en los lugares i e i+1 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+12 
+ 
+RESUMEN 
+Una medida de tendencia central es el valor típico o representativo de un conjunto 
+de datos que suele situarse hacia el centro del conjunto de datos ordenados por 
+magnitud. Este valor puede obtenerse para datos agrupados (distribuciones de 
+frecuencias) o no agrupados (que están ordenados de acuerdo a su magnitud). 
+Las diferentes medidas de tendencia central que se utilizan son: media aritmética 
+o media, mediana, moda, media geométrica, media armónica, y unas medidas 
+afines a la mediana son los percentiles, cuartiles y deciles. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+13 
+ 
+REFERENCIAS 
+ 
+ 
+Chao, L. L. (1997). Introducción a la Estadística. D. F, México: Compañia Editorial 
+Continental, 1985 
+Spiegel, M. R. (1991). Estadistica (2da ed.). D. F, México: McGraw Hill. 
+Stevenson, W. J. (1981). Estadística para administración y economía. D. F, 
+México: Harla. 
+ 
+ 
+ 
+Estadística 
+básica 
+Unidad 2. Medidas de 
+tendencia central y 
+dispersión 
+Contenido 
+ 
+1 
+ 
+Unidad 2. Medidas de tendencia central y dispersión | Contenido  
+ 
+ 
+Índice 
+ 
+Unidad 2. Medidas de tendencia central y dispersión ........................................................ 2 
+Introducción ....................................................................................................................... 2 
+2.1 Medidas de tendencia central ...................................................................................... 4 
+2.1.1 Media aritmética .................................................................................................... 4 
+2.1.2 Mediana ................................................................................................................ 7 
+2.1.3 Moda ..................................................................................................................... 8 
+2.2 Medidas de dispersión ............................................................................................ 14 
+2.2.1 Recorrido ............................................................................................................. 16 
+2.2.2 Varianza .............................................................................................................. 16 
+2.2.3 Desviación estándar ............................................................................................ 17 
+Cierre ............................................................................................................................... 22 
+Referencias de la unidad ................................................................................................. 23 
+ 
+ 
+ 
+ 
+ 
+ 
+2 
+ 
+Unidad 2. Medidas de tendencia central y dispersión | Contenido  
+ 
+Unidad 2. Medidas de tendencia central y dispersión  
+ 
+"Los datos tienen valor solo cuando son comprensibles; de otra forma, no 
+son más que un montón de observaciones aleatorias. Solo se puede lograr a 
+comprensión de los conocimientos que contienen los datos si se combinan 
+el ingenio humano con un software innovador”. 
+ La Alianza de Software    
+ 
+ 
+ 
+Competencia 
+ 
+Utiliza las medidas de posición para describir un conjunto de 
+datos mediante la representación numérica y gráfica de la 
+información obtenida en una muestra o población. 
+ 
+ 
+Introducción 
+ 
+Bienvenida(o) a la segunda unidad de la asignatura Estadística básica.  
+Anteriormente, se abordaron los conceptos básicos de la estadística; se 
+mencionaron aspectos que deben considerarse al momento de recabar 
+información; cómo se pueden acomodar estos datos para su análisis y de qué 
+manera se realizan sus representaciones gráficas, aspectos indispensables para 
+organizar la información obtenida e iniciar su revisión. 
+ 
+En esta unidad estudiarás las medidas de tendencia central y dispersión, 
+procedimientos que permiten el manejo de los datos para identificar su 
+comportamiento y, a partir de ello, conocer las tendencias o los aspectos que 
+requieran una mayor atención por parte del investigador. 
+ 
+Las medidas de tendencia central que se usan más frecuentemente son la moda, 
+la media y la mediana, mientras que las medidas de dispersión son el recorrido, la 
+varianza y la desviación típica o estándar. 
+ 
+Para su estudio, se utilizarán definiciones básicas, ejemplos y el apoyo de videos y 
+tutoriales sobre la obtención de estas medidas en un programa de hojas de 
+cálculo. 
+ 
+ 
+ 
+3 
+ 
+Unidad 2. Medidas de tendencia central y dispersión | Contenido  
+ 
+ 
+ 
+4 
+ 
+Unidad 2. Medidas de tendencia central y dispersión | Contenido  
+2.1 Medidas de tendencia central 
+ 
+Las medidas de tendencia central son los valores que representan un conjunto de 
+datos, de forma tal, que ayudan a saber dónde están acumulados los datos, pero 
+sin indicar cómo se distribuyen. Se llaman así porque tienden a ubicarse en la 
+parte central del conjunto de datos. Las medidas de tendencia central más 
+comunes son la media aritmética, comúnmente conocida como media o 
+promedio, la mediana y la moda.  
+ 
+Figura 1. Medidas de tendencia central. 
+Con la finalidad de que las medidas de tendencia central tengan mayor validez 
+estadística es necesario utilizar fórmulas diferentes para datos agrupados y datos 
+no agrupados, en donde también debe distinguirse si se trabaja con una muestra o 
+con una población. 
+ 
+2.1.1 Media aritmética 
+ 
+• La media aritmética o media se denota por ҧ𝑥o por la letra μ 
+según se calcule en una muestra o en la población, 
+respectivamente. La media es el resultado de dividir la suma de 
+todos los valores (xi) entre el número total de datos, 𝑁para el 
+caso de toda la población y 𝑛para el caso de una muestra. 
+Media
+ 
+5 
+ 
+Unidad 2. Medidas de tendencia central y dispersión | Contenido  
+La fórmula para calcular la media de una distribución de datos varía según la 
+organización de los datos.  
+Fórmulas para datos no agrupados 
+Los datos no agrupados son aquellos que se organizan en una tabla de datos, es 
+decir, cada valor se representa de manera individual. Las fórmulas para calcular la 
+media son: 
+En una población 
+En una muestra 
+μ Media poblacional
+𝑥ҧ Media muestral
+∑ suma 
+N número total de datos de una población 
+n número total de datos de una muestra 
+xi  total de datos/ marca de clase 
+i =1 el subíndice toma valores a partir de 1 
+ 
+En estas fórmulas, la diferencia radica en que el total de la población se 
+representa con la letra N y el total de la muestra con la letra n, en donde la media 
+poblacional se denota con la letra griega “Mu” y la media muestral se presenta 
+como “equis barra”. 
+ 
+ 
+ 
+6 
+ 
+Unidad 2. Medidas de tendencia central y dispersión | Contenido  
+ 
+ 
+ 
+Ejemplo 
+ 
+En una serie de días, elegidos al azar, se registró el tiempo en 
+horas de utilización de dos impresoras en una empresa y se 
+obtuvieron resultados de la tabla 1: 
+Impresora I:  3.2, 2.1, 2.7, 3.4, 1.9, 4.2, 3.8, 2.6, 5.2, 4
+Impresora II: 3.4, 3.3, 2.5, 4.6, 2.8, 3.6, 4.3 
+Se requiere lo siguiente: encontrar el tiempo medio de 
+utilización de cada impresora. 
+ 
+ 
+Impresora I 
+Impresora II 
+1 
+1,9 
+2,5 
+2 
+2,1 
+2,8 
+3 
+2,6 
+3,3 
+4 
+2,7 
+3,4 
+5 
+3,2 
+3,6 
+6 
+3,4 
+4,3 
+7 
+3,8 
+4,6 
+8 
+4 
+ 
+9 
+4,2 
+ 
+10 
+5,2 
+ 
+Tabla 1. Datos ordenados del uso de dos impresoras. 
+ 
+Respuestas: 
+Para obtener la media de la impresora 1 se suma cada uno de 
+los valores: 1,9+2,1+2,6+2,7, +3,2+3,4+3,8+4,0+4,2+5,2 a 
+continuación el resultado de la sumatoria que es 33.1, se 
+divide entre el número de observaciones de la muestra que es 
+10 y se obtiene el resultado que es 3,31. Análogamente, se 
+realiza el mismo procedimiento para la impresora 2 y se 
+obtiene el resultado de 3,5. 
+ 
+Media impresora I 3,31  
+ 
+Media impresora II 3,5 
+ 
+ 
+7 
+ 
+Unidad 2. Medidas de tendencia central y dispersión | Contenido  
+2.1.2 Mediana 
+ 
+ 
+ 
+Ejemplo 
+ 
+Para cuando la cantidad de valores de la distribución es impar, 
+supón que se tienen los siguientes valores: 2, 4, 0, 8, 6, 4, 7, 1, 
+1, 0, 8, 6, 9. 
+1. Se ordenan los 
+valores de menor a 
+mayor. 
+0, 0, 1, 1, 2, 4, 4, 6, 6, 7, 8, 8, 
+9 
+2. Se busca el valor del 
+centro. 
+El dato que divide a la mitad 
+es: 4, por tanto, la mediana. 
+Me: 4 
+3. Se ordenan los 
+valores de menor a 
+mayor. 
+0, 0, 1, 1, 2, 4, 4, 6, 6, 7, 8, 8, 
+9 
+4. Se busca el valor del 
+centro. 
+El dato que divide a la mitad 
+es: 4, por lo tanto la mediana 
+Me: 4 
+Para cuando la cantidad de valores es par 
+• La mediana (Me) es el valor que divide a la mitad la serie de 
+datos que se tienen. Es decir, la mediana queda en medio de 
+todos los datos cuando los acomodas, ya sea en orden 
+creciente o decreciente, entonces, el número de datos que 
+queda a la izquierda de la mediana es igual al número de datos 
+que queda a la derecha.
+• Si 𝑛es impar hay un dato que queda en medio de todos, este 
+será igual a la mediana. Si 𝑛es par hay dos datos que quedan 
+en medio de todos, en este caso la mediana es el promedio de 
+esos dos datos, es decir, su suma dividida entre dos.
+Mediana
+ 
+8 
+ 
+Unidad 2. Medidas de tendencia central y dispersión | Contenido  
+Supón que se tienen los siguientes valores: 5, 7, 2, 3, 1, 6, 9, 8, 
+6, 4, 7, 1, 3, 2. 
+1. Se ordenan los valores de 
+menor a mayor. 
+1, 1, 2, 2, 3, 3, 4, 5, 6, 6, 
+7, 7, 8, 9 
+2. Se buscan los valores del 
+centro. 
+1, 1, 2, 2, 3, 3, 4, 5, 6, 6, 
+7, 7, 8, 9 
+3. Se promedian los valores 
+del centro. 
+ 
+Por tanto, Me: 4.5 
+ 
+ 
+2.1.3 Moda 
+Para el caso de la moda (Mo), en los datos no agrupados, la moda corresponde al 
+valor que más se repite. Si se tienen los siguientes datos: 
+1,1,2,2,3,3,4,4,4,4,5,5,6,6,7,8,9,9,9 la moda es: 4.  
+ 
+Ejemplo 
+Para el caso de la moda (Mo) en los datos no agrupados, si se 
+tienen los siguientes datos: 1,1,2,2,3,3,4,4,4,4,5,5,6,6,7,8,9,9,9 
+la moda es: 4.  
+Fórmulas para datos agrupados 
+ 
+Fórmula para calcular la media en datos agrupados por frecuencias simples 
+ 
+Los datos agrupados en frecuencias son aquellos que se organizan en una tabla 
+de frecuencias, es decir, las tablas que contienen en una columna el valor de la 
+variable (𝑥𝑖) y en otra columna la frecuencia (𝑓𝑖) o el número de veces que se 
+• Corresponde al valor que más se repite.
+Moda
+ 
+9 
+ 
+Unidad 2. Medidas de tendencia central y dispersión | Contenido  
+repite cada valor en una serie de datos. Para calcular la media con datos 
+agrupados se realiza la sumatoria del valor de la variable (𝑥𝑖) por el valor de su 
+frecuencia (𝑓𝑖) y el resultado se divide, para el caso de la población, entre N, y 
+para el caso de la muestra, entre n. 
+ 
+Las fórmulas para calcular la media con los datos organizados de esta manera 
+son: 
+En una población 
+En una muestra 
+μ Media poblacional
+𝑥ҧ Media muestral
+∑ suma 
+N número total de datos de una población 
+n número total de datos de una muestra 
+xi  total de datos/ marca de clase 
+fi   frecuencia absoluta 
+i =1 el subíndice toma valores a partir de 1 
+Fórmula para calcular la media en datos agrupados por intervalos 
+Los datos agrupados en intervalos son los que se organizan dentro de un rango 
+establecido entre un límite inferior y un límite superior. Recuerda que las tablas de 
+intervalos muestran el número de datos que abarca cada intervalo (frecuencia por 
+intervalo). 
+ 
+Las fórmulas para calcular la media con los datos organizados de esta manera 
+son: 
+ 
+ 
+10 
+ 
+Unidad 2. Medidas de tendencia central y dispersión | Contenido  
+En una población 
+En una muestra 
+ 
+μ Media poblacional
+𝑥ҧ Media muestral
+∑ suma 
+N número total de datos de una población 
+n número total de datos de una muestra 
+Mci  marca de clase 
+fi   frecuencia absoluta 
+i =1 el subíndice toma valores a partir de 1 
+En donde debes realizar la sumatoria de cada marca de clase (Mci) por su 
+frecuencia (fi) y el resultado se divide entre el total de elementos 
+poblacionales (N), si se trata de población, o bien, entre los elementos de la 
+muestra (n).  
+ 
+ 
+ 
+Ejemplo 
+ 
+En la tabla 2 se presentan, mediante una distribución de 
+frecuencias, los kilómetros recorridos por estudiantes en la 
+universidad. Determina la media. 
+ 
+ 
+ 
+ 
+ 
+11 
+ 
+Unidad 2. Medidas de tendencia central y dispersión | Contenido  
+ 
+#  CLASE 
+CLASES 
+fi 
+fa 
+Marca de clase MC 
+MC*  fi 
+Li 
+Ls 
+1 
+0.1 
+18 
+15 
+15 
+9.05 
+135.75 
+2 
+18.1 
+36 
+14 
+29 
+27.05 
+378.7 
+3 
+36.1 
+54 
+28 
+57 
+45.05 
+1261.4 
+4 
+54.1 
+72 
+26 
+83 
+63.05 
+1639.3 
+5 
+72.1 
+90 
+17 
+100 
+81.05 
+1377.85 
+100 
+4793.00 
+MEDIA 
+47.93 
+Tabla 2. Media de kilómetros recorridos por estudiantes de la universidad. 
+ 
+Fórmula para calcular la mediana 
+ 
+Cuando se quiere calcular la mediana en datos agrupados por intervalos, se tiene 
+que buscar el intervalo donde la frecuencia acumulada llega hasta la mitad de la 
+suma de las frecuencias absolutas, es decir, es necesario localizar el intervalo 
+donde se encuentre 
+𝑁
+2, para lo cual se utiliza la siguiente fórmula:  
+𝐿𝑖 = Límite inferior del renglón en donde debe estar la 
+mediana. 
+𝐹𝑖−1 = Frecuencia acumulada anterior al renglón de la 
+mediana. 
+𝑓𝑖 = Frecuencia del renglón de la mediana. 
+𝑎𝑖 = Tamaño del intervalo. 
+ 
+Ejemplo 
+ 
+Recuerda que la mediana representa el valor que divide a los 
+datos en la mitad exacta, es decir, a la derecha del valor de la 
+mediana se encuentran el 50 % de los datos y a la izquierda de 
+dicho valor el otro 50 %, por lo que para una distribución con 
+datos agrupados se deben seguir los siguientes pasos. 
+ 
+12 
+ 
+Unidad 2. Medidas de tendencia central y dispersión | Contenido  
+Encontrar la clase de la mediana. Para ello, debe buscarse en qué 
+clase se encuentra 
+𝑁
+2 =
+40
+2 = 20. 
+Identificar en la frecuencia acumulada el dato 20.  
+Ubicar el límite inferior de la clase de la mediana que es igual a 6.63. 
+Observar la frecuencia de la clase de la mediana que es igual a 12. 
+Ubicar la frecuencia acumulada anterior a la clase de la mediana es 
+igual a 14. 
+Identificar la amplitud de la clase  que es  21. 
+La tabla 3 representa algunos de los pasos descritos: 
+Li 
+Ls 
+Fi 
+Fa 
+5.97 
+6.18 
+2 
+2 
+6.19 
+6.4 
+5 
+7 
+6.41 
+6.62 
+7 
+14 
+6.63 
+6.84 
+12 
+26 
+6.85 
+7.06 
+8 
+34 
+7.07 
+7.28 
+6 
+40 
+Tabla 3. Mediana de los kilómetros caminados por estudiantes de la universidad. 
+ 
+Sustituyendo en la fórmula se tiene que el valor de la mediana es 6.73. 
+ 
+ 
+Fórmula para calcular la moda 
+ 
+La moda es el valor del dato que más veces se repite, esto es, el valor cuya 
+frecuencia absoluta es mayor. La moda se denota como Mo. Algunas veces el 
+valor que más se repite puede no ser único, es decir, puede haber dos o más 
+datos que aparezcan con la misma frecuencia absoluta, siendo esta la mayor. En 
+esas ocasiones se habla de poblaciones o muestras bimodales cuando existen 
+1 
+2 
+3 
+4 
+5 
+6 
+2 
+3 
+4 
+5 
+ 
+13 
+ 
+Unidad 2. Medidas de tendencia central y dispersión | Contenido  
+dos modas o multimodales si existen más de dos. Por ejemplo, si se toma una 
+muestra de hombres y mujeres y se miden sus estaturas, se tienen dos modas. 
+Cuando la distribución de datos es por intervalos de clase, primero se localiza el 
+intervalo que tiene mayor frecuencia absoluta y se utiliza la siguiente fórmula para 
+calcular la moda: 
+ 
+𝐿𝑖 = Límite inferior del renglón en 
+donde debe estar la moda. 
+𝑓𝑖 = Frecuencia del renglón de la 
+moda. 
+𝑓𝑖+1 = Frecuencia ulterior al renglón 
+de la moda. 
+𝑓𝑖−1 = Frecuencia anterior al renglón 
+de la moda. 
+𝑎𝑖 = Tamaño del intervalo. 
+ 
+Ejemplo 
+ 
+Como se mencionó, la moda corresponde al valor o valores, si 
+es multimodal, que más se repiten en una distribución. Para el 
+caso de datos agrupados deben seguirse los siguientes pasos 
+para obtener el valor de la moda.  
+ 
+Pasos para buscar la moda: 
+Ubicar la clase de la moda y esta es la clase donde se tienen más 
+datos, es decir, hay 12 datos entre 6.63 y 6.84, como puedes 
+observar en la cuarta fila.  
+Identificar el límite inferior de la clase de la moda, el cual es 6.63. 
+Calcular (𝑓𝑖−𝑓𝑖−1) = 12 −7 = 5  
+Calcular (𝑓𝑖−𝑓𝑖+1) = 12 −8 = 4 
+1 
+2 
+3 
+4 
+ 
+14 
+ 
+Unidad 2. Medidas de tendencia central y dispersión | Contenido  
+Encontrar la amplitud de la clase 21. 
+La tabla 4 representa algunos de los pasos descritos: 
+Li 
+Ls 
+Fi 
+Fa 
+5.97 
+6.18 
+2 
+2 
+6.19 
+6.4 
+5 
+7 
+6.41 
+6.62 
+7 
+14 
+6.63 
+6.84 
+12 
+26 
+6.85 
+7.06 
+8 
+34 
+7.07 
+7.28 
+6 
+40 
+Tabla 4. Moda de los kilómetros caminados por estudiantes de la universidad. 
+ 
+Sustituyendo en la fórmula de la moda se tiene 6.74. 
+ 
+ 
+ 
+Actividad 1. Análisis de datos en hojas de cálculo 
+ 
+Ahora que has revisado las medidas de tendencia central, 
+realiza la actividad. Localiza las instrucciones en el documento 
+correspondiente en el aula virtual, Unidad 2. 
+ 
+ 
+2.2 Medidas de dispersión 
+ 
+A diferencia de las medidas de tendencia central que registran acumulaciones 
+mediante un solo punto, las medidas de dispersión ubican el grado de 
+separación o alejamiento que tiene una variable estadística en torno a una 
+medida de posición o tendencia central. Este grado de separación indica lo 
+representativa que es la medida de posición con respecto al conjunto total de 
+datos. A mayor dispersión menor representatividad de la medida de posición y 
+viceversa. 
+5 
+1 
+2 
+ 
+15 
+ 
+Unidad 2. Medidas de tendencia central y dispersión | Contenido  
+Las medidas de dispersión más comunes son el recorrido, la varianza y la 
+desviación estándar. 
+Figura 2. Separación de variables a partir de una medida central. 
+ 
+ 
+ 
+ 
+Actividad 2. Cuestionario de Estadística Básica 
+ 
+Ahora que has revisado las medidas de tendencia central y qué 
+son las medidas de dispersión, realiza la actividad. Localiza las 
+instrucciones en el documento correspondiente en el aula 
+virtual, Unidad 2. 
+ 
+ 
+ 
+ 
+16 
+ 
+Unidad 2. Medidas de tendencia central y dispersión | Contenido  
+ 
+2.2.1 Recorrido 
+ 
+ 
+ 
+La fórmula para calcularlo es: 
+ 
+ 
+Re = máx xi – min xi 
+máx xi es el valor máximo del a variable  
+min xi es el valor mínimo de la variable 
+ 
+ 
+ 
+ 
+Ejemplo 
+Supongamos que tenemos la siguiente distribución de datos:  
+ 
+69, 68, 52, 57, 69, 71, 78, 52, 74, 74, 69, 52, 76.  
+ 
+Calculamos el rango, sustituyendo los valores:  
+Re=78-52=26 
+ 
+Al igual que las medidas de tendencia central, las medidas de dispersión se 
+pueden obtener a partir de datos agrupados o no agrupados y de manera análoga 
+para datos poblacionales o muestrales.  
+ 
+2.2.2 Varianza 
+ 
+ 
+ 
+ 
+• Representa la distancia que existe entre el primero y el último 
+valor de la variable, también se le conoce como rango y se 
+denota por Re.
+Recorrido
+• Mide la mayor o menor dispersión de los valores de la variable 
+respecto a la media aritmética. Siempre es mayor o igual que 
+cero y menor que infinito. Se define como la media de los 
+cuadrados de las diferencias del valor de los datos menos la 
+media aritmética de estos.
+Varianza
+ 
+17 
+ 
+Unidad 2. Medidas de tendencia central y dispersión | Contenido  
+ 
+Las fórmulas de la varianza para datos no agrupados son: 
+ 
+En una población 
+En una muestra 
+s2 varianza 
+∑ suma
+𝑥ҧ media muestral 
+N número total de datos de una población 
+n número total de datos de una muestra 
+m  media 
+xi    marca de clase 
+i =1 el subíndice toma valores a partir de 1 
+Para obtener la varianza se realiza la sumatoria de cada valor menos la media 
+y se eleva al cuadrado y el resultado se divide ya sea entre el valor poblacional 
+(N), o bien el muestral menos 1, que corresponde a: n-1. 
+2.2.3 Desviación estándar 
+ 
+• Muestra qué tan alejado está un dato del valor de la media 
+aritmética, es decir, la diferencia que hay entre un dato y la 
+media aritmética. Se denota como S o , según se calcule en 
+una muestra o en toda la población, respectivamente. Se define 
+como la raíz cuadrada positiva de la varianza. 
+Desviación estándar
+ 
+18 
+ 
+Unidad 2. Medidas de tendencia central y dispersión | Contenido  
+Las fórmulas de la desviación típica o estándar para datos no agrupados son: 
+ 
+En una población 
+En una muestra 
+ desviación típica o estándar
+∑ suma
+N número total de datos de una población
+n número total de datos de una muestra
+i =1 el subíndice toma valores a partir de 1
+xi marca de clase 
+μ Media poblacional
+s varianza 
+𝑥ҧ Media muestral 
+Es decir que, al valor de la varianza, ya sea poblacional o muestral, se le aplica la 
+raíz cuadrada y se obtiene la desviación típica o estándar. 
+ 
+Datos agrupados (varianza y desviación estándar) 
+ 
+Varianza 
+ 
+Las fórmulas para calcular la varianza en datos agrupados por intervalos son las 
+siguientes: 
+ 
+ 
+ 
+19 
+ 
+Unidad 2. Medidas de tendencia central y dispersión | Contenido  
+ 
+ desviación típica o estándar
+∑ suma 
+N número total de datos de una población 
+fi   frecuencia absoluta 
+Mci   marca de clase 
+μ Media poblacional 
+s varianza 
+n número total de datos de una muestra 
+𝑥ҧ Media muestral 
+i =1 el subíndice toma valores a partir de 1 
+En este caso, se realiza la sumatoria de cada marca de clase menos la media 
+(ya sea poblacional o muestral, según sea el caso) y se eleva al cuadrado, al final 
+se divide entre la población o bien la muestra, según se trate. 
+ 
+Desviación estándar 
+ 
+Las fórmulas para calcular la desviación típica o estándar en datos agrupados por 
+intervalos son las siguientes: 
+ 
+ 
+ 
+20 
+ 
+Unidad 2. Medidas de tendencia central y dispersión | Contenido  
+ 
+En una población 
+En una muestra 
+ desviación típica o estándar
+∑ suma 
+N número total de datos de una población 
+fi   frecuencia absoluta 
+Mci   marca de clase 
+μ Media poblacional 
+s varianza 
+n número total de datos de una muestra 
+𝑥ҧ Media muestral 
+i =1 el subíndice toma valores a partir de 1 
+De manera análoga al resultado de la varianza se le aplica la raíz cuadrada y se 
+obtiene la desviación estándar, ya sea para una población o bien una muestra. 
+ 
+ 
+ 
+21 
+ 
+Unidad 2. Medidas de tendencia central y dispersión | Contenido  
+ 
+Ejemplo 
+ 
+En la tabla 5 existen datos que se refieren al diámetro en 
+pulgadas de un engrane. 
+ 
+Diámetro de un engrane 
+6 
+6.25 
+6.5 
+6.65 
+6.75 6.75 
+7 
+7.1 
+6 
+6.25 
+6.5 
+6.7 
+6.75 
+7 
+7 
+7.15 
+6.25 
+6.5 
+6.5 
+6.7 
+6.75 
+7 
+7 
+7.15 
+6.25 
+6.5 
+6.5 
+6.75 
+6.75 
+7 
+7 
+7.25 
+6.25 
+6.5 
+6.65 
+6.75 
+6.75 
+7 
+7.1 
+7.25 
+Tabla 5. Datos del diámetro en pulgadas de un engrane. 
+ 
+ 
+ 
+Se obtiene la media, la varianza y la desviación estándar. 
+ 
+LI 
+LS 
+FI 
+MC 
+FA 
+FR 
+FRA 
+F. Porcentual (360*
+FI)/N 
+FI*MC 
+(MC-
+MEDIA)
+^2*FI 
+5.97 
+6.18 
+2 
+6.08 
+2 
+0.05 
+0.05 
+5 
+18 
+12.15 
+0.83 
+6.19 
+6.4 
+5 
+6.30 
+7 
+0.13 
+0.18 
+12.5 
+45 
+31.475 
+0.90 
+6.41 
+6.62 
+7 
+6.52 
+14 
+0.18 
+0.35 
+17.5 
+63 
+45.605 
+0.29 
+6.63 
+6.84 
+12 
+6.74 
+26 
+0.30 
+0.65 
+30 
+108 
+80.82 
+0.00 
+6.85 
+7.06 
+8 
+6.96 
+34 
+0.20 
+0.85 
+20 
+72 
+55.64 
+0.45 
+7.07 
+7.28 
+6 
+7.18 
+40 
+0.15 
+1.00 
+15 
+54 
+43.05 
+1.25 
+ 
+N 
+40 
+ 
+ 
+ 
+ 
+100 
+360 
+268.74 
+3.72 
+ 
+Tabla 6. Datos agrupados del diámetro en pulgadas de un engrane. 
+ 
+Media = 
+6.72 
+Varianza =  
+0.093 
+Desviación estándar = 
+0.305 
+ 
+ 
+ 
+ 
+22 
+ 
+Unidad 2. Medidas de tendencia central y dispersión | Contenido  
+Recursos de apoyo 
+ 
+ 
+Revisa los siguientes videos: 
+ 
+Tabla de frecuencia y medidas centrales y de dispersión 
+en Excel. 
+https://youtu.be/CJRtMPF7gdQ 
+Medidas de tendencia central para datos no agrupados 
+https://youtu.be/OHkcBcbKfuY 
+ 
+ 
+ 
+Actividad 3. Aplicaciones de las medidas de tendencia 
+central 
+ 
+Ahora que has revisado las medidas de tendencia centra y las 
+medidas de dispersión, realiza la actividad. Localiza las 
+instrucciones en el documento correspondiente en el aula 
+virtual, Unidad 2. 
+ 
+ 
+Cierre 
+ 
+En esta unidad revisaste los procedimientos básicos para el manejo de datos 
+estadísticos con los que puedes obtener información sobre el comportamiento de 
+los datos. El uso de la media, la moda, la mediana, el rango, la varianza y la 
+desviación estándar permiten tener puntos de referencia para realizar 
+interpretaciones, pues proporciona el dato más representativo, o bien, el grado de 
+variabilidad de esas cifras respecto a su conjunto. También aprendiste cómo 
+obtener programas de hojas de cálculo con una licencia educativa y la manera en 
+que pueden utilizarse para facilitar el análisis de la información. 
+ 
+ 
+ 
+23 
+ 
+Unidad 2. Medidas de tendencia central y dispersión | Contenido  
+Referencias de la unidad 
+ 
+ 
+Borrego, S. (2008). Estadística descriptiva e inferencial. En Revista digital 
+innovación y experiencias educativas 13.  
+Casal, J. y Mateu, E. (2003). Tipos de muestreo. En Revista Epidem. Med. Prev. 1: 
+3-7.  
+Castillo, I. (2006). Estadística descriptiva y cálculo de probabilidades. México: 
+Pearson Educación. 
+Galbiati, J. M. (s/f). Conceptos Básicos de Estadística. Pontificia Universidad 
+Católica de Valparaíso, Instituto de Estadística. Disponible en: 
+http://www.jorgegalbiati.cl/ejercicios_4/ConceptosBasicos.pdf 
+Lind, D., Marchal, W. y Wathen, S. (2008). Estadística aplicada a los negocios y la 
+economía. (Decimotercera edición). México: McGraw-Hill. 
+Merriam-Webster Online Dictionary. Concept statistics. Disponible en: 
+http://www.merriam-webster.com/dictionary/statistics 
+Montgomery, D. C. y Runger, G. C. (1996). Probabilidad y Estadística aplicadas a 
+la Ingeniería. (Cuarta edición). México: McGraw-Hill. 
+OECD (s.f.). Tu Índice para una Vida Mejor. Disponible en 
+http://www.oecdbetterlifeindex.org/es/countries/mexico-es/ 
+Ritchey, F. (2008). Estadística para las ciencias sociales. (Segunda edición). 
+México: McGraw-Hill. 
+Ruiz, D. (2004). Manual de estadística. Disponible en: 
+http://www.eumed.net/cursecon/libreria/drm/ped-drm-est.htm 
+Wackerly, D. D.; Mendenhall III, W. y Scheaffer, R. L. (2010). Estadística 
+matemática con aplicaciones. (Séptima edición). México: Cengage 
+Learning. 
+ 
+24 
+ 
+Unidad 2. Medidas de tendencia central y dispersión | Contenido  
+Walpole R. E., Myers, R. H., et al. (2007). Probabilidad y Estadística para 
+Ingeniería y ciencias. (Octava edición). México: Pearson Educación. 
+ 
+ 
+ 
+25 
+ 
+Unidad 2. Medidas de tendencia central y dispersión | Contenido  
+ 
+ 
+ 
+Coordinación general 
+ 
+María Teresa Greta Trangay Vázquez 
+Coordinación Académica y de Investigación 
+Dolores Alejandra Vásquez Carbajal 
+División de Ciencias Exactas Ingeniería y Tecnología 
+Luis Mariano Torres Pacheco 
+División de Ciencias de la Salud, Biológicas y 
+Ambientales 
+Patricia Ávila Muñoz 
+División de Ciencias Administrativas 
+Benjamín Rafael Ron Delgado 
+División de Ciencias Sociales 
+María del Socorro Luna Ávila 
+Educación Continua 
+ 
+ 
+Diseño metodológico y didáctico 
+Jorge Alberto Alvarado Castro 
+Guadalupe García Albarrán 
+ 
+Corrección de estilo 
+María Guadalupe Irasema Rosel Moreno 
+ 
+ 
+Diseño editorial, gráfico e integración digital 
+Estrella Ivonne Yáñez Romero 
+Martha Cristina Segura Morán 
+ 
+ 
+ 
+ 
+© 2019, todos los derechos reservados 
+ 
+La composición de interiores, diseño y la producción digital de contenidos e integración en aula 
+virtual fue realizada por la Universidad Abierta y a Distancia de México (UnADM). 
+ 
+ 
+ 
+Créditos 
+ 
+3
+MEDIDAS DE TENDENCIA CENTRAL
+LOGRO DE LA SESIÓN
+Al ﬁnalizar la sesión de aprendizaje el estudiante calcula e interpreta las medidas de tendencia central para
+datos no agrupados y agrupados.
+3.1
+Medidas de tendencia central
+Son valores representativos que tienden a situarse en el centro del conjunto de datos. Las medidas de tendencia
+central más comunes son:
+La media aritmética
+La mediana
+La moda
+3.1.1.
+La media aritmética o media
+¡
+x
+¢
+La media aritmética es un valor central que resume al conjunto de datos.
+Calculo de la media para datos no agrupados
+Sea x1, x2, ···, xn un conjunto de n observaciones de la variable X , la media aritmética es deﬁnida como:
+x =
+nX
+i=1
+xi
+n
+La función PROMEDIO( ) de Excel puede utilizarse para calcular la media.
+Ejemplo 3.1
+Millones de personas trabajan para sus empresas desde sus hogares. A continuación se presenta una mues-
+tra de datos que dan las edades de estas personas que trabajan desde sus hogares. 18, 54, 20, 46, 26, 48, 53,
+27, 26, 37. Calcule e interprete la media.
+UTP Sede Arequipa
+1
+Guia 02
+MEDIDAS DE TENDENCIA CENTRAL
+Cálculo de la media para datos agrupados
+Sea x1, x2, ···, xn un conjunto de n observaciones de la variable X con sus respectivas frecuencias absolutas
+f1, f2, ···, fk. La media aritmética está deﬁnida de la siguiente forma:
+Para una variable cuantitativa discreta:
+x =
+kX
+i=1
+xi fi
+n
+donde xi es el valor observado.
+Para una variable cuantitativa continua:
+x =
+kX
+i=1
+xi fi
+n
+donde xi es la marca de clase.
+Ejemplo 3.2
+Un fabricante de radios portátiles obtuvo una muestra de 50 radios de la producción de una sema-
+na. Las radios se examinaron minuciosamente y el número de defectos encontrados fue el siguiente:
+Número de defectos
+Número de radios
+0
+12
+1
+15
+2
+17
+3
+6
+Total
+Calcule e interprete la media
+Ejemplo 3.3
+La siguiente distribución de frecuencias representa la duración de llamadas telefónicas efectuadas por 180
+personas durante el ﬁn de semana en el que se celebraba el Día del Trabajo.
+Duración de la llamada (minutos)
+Número de personas
+[1,8[
+36
+[8,15[
+42
+[15,22[
+48
+[22,29[
+24
+[29,36[
+18
+[36,43[
+12
+Total
+Calcule la duración media de dichas llamadas.
+UTP Sede Arequipa
+2
+Guia 02
+ESTADÍSTICA APLICADA PARA LOS NEGOCIOS
+3.1.2.
+La mediana (Me)
+Es la medida de tendencia central que se localiza en el centro de un conjunto de datos ordenados (en forma
+creciente o decreciente). La mediana divide en dos partes iguales al conjunto de datos..
+Calculo de la mediana para datos no agrupados
+Los datos xi se ordenan en forma creciente o decreciente, luego de acuerdo al tamaño de la muestra n
+tenemos los siguientes casos:
+Si n es impar, Me = x n+1
+2
+Si n es par, Me =
+x n
+2 + x n
+2 +1
+2
+La función MEDIANA( ) de Excel puede utilizarse para calcular la mediana de un conjunto de datos.
+Ejemplo 3.4
+Millones de personas trabajan para sus empresas desde sus hogares. A continuación se presenta una mues-
+tra de datos que dan las edades de estas personas que trabajan desde sus hogares. 18, 54, 20, 46, 26, 48, 53,
+27, 26, 37.
+Calcule e interprete la mediana.
+Cálculo de la mediana para datos agrupados
+1. Caso de una variable cuantitativa discreta: Si todos los valores de una variable discreta se agrupan
+en una distribución de frecuencias, obteniendo en la primera columna x1,x2,··· ,xk valores distintos.
+Primero se calcula n
+2 de tal modo que se cumple: Fi−1 ≤n
+2 < Fi. Luego,
+Si n
+2 coincide con algún Fi−1 entonces la mediana es:
+Me = xi + xi−1
+2
+Si Fi−1 ≤n
+2 < Fi entonces la mediana es:
+Me = xi
+2. Caso de una variable cuantitativa continua: Si los datos se agrupan en una distribución de frecuen-
+cias por intervalos, la mediana se calcula de la siguiente manera:
+Se determina el intervalo que contiene a la mediana con:
+Fi−1 ≤n
+2 < Fi
+Luego se aplica la formula:
+Me = Lin f +C
+· n
+2 −Fi−1
+fi
+¸
+UTP Sede Arequipa
+3
+Guia 02
+MEDIDAS DE TENDENCIA CENTRAL
+donde:
+Lin f : Es el límite inferior del intervalo que contiene a la mediana.
+Fi−1: Es la frecuencia absoluta acumulada anterior al intervalo que contiene a la mediana.
+fi: Es la frecuencia absoluta del intervalo que contiene a la mediana.
+n: Es el número de datos observados.
+C: Es la amplitud del intervalo que contiene a la mediana.
+Ejemplo 3.5
+Un fabricante de radios portátiles obtuvo una muestra de 50 radios de la producción de una sema-
+na. Las radios se examinaron minuciosamente y el número de defectos encontrados fue el siguiente:
+Número de defectos
+Número de radios
+0
+12
+1
+15
+2
+17
+3
+6
+Total
+Calcule e interprete la mediana
+Ejemplo 3.6
+La siguiente distribución de frecuencias representa la duración de llamadas telefónicas efectuadas por 180
+personas durante el ﬁn de semana en el que se celebraba el Día del Trabajo.
+Duración de la llamada (minutos)
+Número de personas
+[1,8[
+36
+[8,15[
+42
+[15,22[
+48
+[22,29[
+24
+[29,36[
+18
+[36,43[
+12
+Total
+Calcule e interprete la mediana.
+UTP Sede Arequipa
+4
+Guia 02
+ESTADÍSTICA APLICADA PARA LOS NEGOCIOS
+3.2
+La moda (Mo)
+Es el valor que más se repite o aquel que tiene la mayor frecuencia. La moda no siempre existe o es única.
+Calculo de la moda para datos no agrupados
+Se ubica los valores que más se repiten.
+Ejemplo 3.7
+Se tiene los salarios mensuales en dólares de los trabajadores de tres empresas. Determinar e interpretar la
+moda de los sueldos de las tres empresas.
+a. Empresa A: 800, 700, 800, 900, 600, 800, 850.
+b. Empresa B: 800, 700, 800, 900, 600, 700, 750.
+c. Empresa C: 800, 700, 750, 900, 600, 850, 650.
+Calculo de la moda para datos agrupados
+1. Caso de una variable cuantitativa discreta: Si todos los valores de una variable cuantitativa discreta
+se agrupan en una distribución de frecuencias, la moda es aquel valor que tiene la mayor frecuencia
+absoluta.
+2. Caso de una variable cuantitativa continua: Si los datos se agrupan en una distribución de frecuen-
+cias por intervalos, la moda se calcula de la siguiente manera:
+Se determina el intervalo donde se encuentra la moda (intervalo modal), es aquella que tiene
+mayor frecuencia absoluta.
+Luego se aplica la formula:
+Mo = Lin f +C
+·
+d1
+d1 +d2
+¸
+donde:
+d1 = fi −fi−1
+d2 = fi −fi+1
+Lin f : Es el limite inferior del intervalo modal.
+fi: Es la frecuencia absoluta del intervalo modal.
+fi−1: Es la frecuencia absoluta del intervalo anterior al intervalo modal.
+fi+1: Es la frecuencia absoluta del intervalo posterior al intervalo modal.
+C: Es la amplitud del intervalo modal.
+UTP Sede Arequipa
+5
+Guia 02
+MEDIDAS DE TENDENCIA CENTRAL
+Ejemplo 3.8
+Un fabricante de radios portátiles obtuvo una muestra de 50 radios de la producción de una sema-
+na. Las radios se examinaron minuciosamente y el número de defectos encontrados fue el siguiente:
+Número de defectos
+Número de radios
+0
+12
+1
+15
+2
+17
+3
+6
+Total
+Calcule e interprete la moda
+Ejemplo 3.9
+La siguiente distribución de frecuencias representa la duración de llamadas telefónicas efectuadas por 180
+personas durante el ﬁn de semana en el que se celebraba el Día del Trabajo.
+Duración de la llamada (minutos)
+Número de personas
+[1,8[
+36
+[8,15[
+42
+[15,22[
+48
+[22,29[
+24
+[29,36[
+18
+[36,43[
+12
+Total
+Calcule e interprete la moda.
+Ejemplo 3.10
+En el siguiente histograma:
+UTP Sede Arequipa
+6
+Guia 02
+ESTADÍSTICA APLICADA PARA LOS NEGOCIOS
+a. Indique la variable y el tipo de variable.
+b. ¿Cuál es el sueldo más frecuente?
+c. ¿Cuál es el sueldo medio de los empleados de la empresa?
+d. ¿Cual es el sueldo mínimo del 50% de los empleados que ganan más?
+e. ¿Cuál de las medidas de tendencia central usaría para representar estos datos? Justiﬁque su respuesta.
+Ejemplo 3.11
+De la base de datos en Excel “Datos Inmuebles”, se desea conocer el tipo de inmueble que se ha vendido
+con mayor frecuencia.
+a. Indique la variable y le tipo de variable?
+b. ¿Cuál es tipo de inmueble que se ha vendido con mayor frecuencia?
+c. ¿Cómo se llama la medida estadística utilizada para para responder la pregunta anterior?
+UTP Sede Arequipa
+7
+Guia 02
+MEDIDAS DE TENDENCIA CENTRAL
+Ejemplo 3.12
+De las propiedades que vende la compañía inmobiliaria “Todo se vende” analice el área de los inmuebles.
+a. Indique la variable y el tipo de variable.
+b. ¿Por debajo de que área se encuentran el 50% de los inmuebles con menor superﬁcie?
+c. ¿Cuál es la medida estadística utilizada para responde la pregunta anterior? ¿Por qué?
+d. ¿Cuánto es el valor de la media? Describa el resultado según el contexto.
+e. Si le dieran a escoger entre la media o moda, ¿cuál de estas dos medidas de tendencia central escogería
+para representar a los datos?
+EJERCICIOS ADICIONALES
+Utilizando Microsoft Excel o de forma manual, resuelva los siguientes ejercicios.
+1. El gerente de producción de una imprenta desea determinar el tiempo promedio necesario para fotograﬁar
+una placa de impresión. Utilizando un cronómetro y observando a los operadores, registra los siguientes
+tiempos (en segundos):
+20.4
+20.0
+22.2
+23.8
+21.3
+25.1
+21.2
+22.9
+28.2
+24.3
+22.0
+24.7
+25.7
+24.9
+22.7
+24.4
+24.3
+23.6
+23.2
+21.0
+Un tiempo promedio por placa menor a los 23 segundos indica una productividad satisfactoria. ¿Debe estar
+preocupado el gerente de producción?
+2. En el distrito de Cerro Colorado, ante la pregunta del número de veces que un estudiante dio un examen de
+admisión a una universidad, una muestra de 20 estudiantes marcó las siguientes respuestas:
+3
+1
+2
+4
+1
+3
+2
+3
+2
+4
+1
+2
+1
+2
+2
+1
+2
+4
+3
+2
+Calcule e interprete las medidas de tendencia central.
+UTP Sede Arequipa
+8
+Guia 02
+ESTADÍSTICA APLICADA PARA LOS NEGOCIOS
+3. En la siguiente tabla se presenta la distribución de salarios en miles de soles de una muestra de 50 trabaja-
+dores de una Universidad del mes de marzo del presente año.
+Salario
+Número de trabajadores
+[2;4[
+8
+[4;6[
+18
+[6;8[
+12
+[8;10[
+7
+[10;12[
+5
+Total
+a. Indique la variable y le tipo de variable.
+b. ¿Cuál es el salario más frecuente?
+c. ¿Cuál es el salario promedio de los trabajadores de la universidad?
+d. ¿Cual es el salario mínimo del 50% de los trabajadores que ganan más?
+4. Una empresa de transportes de Lima Metropolitana conocido como la línea 40 que recientemente brinda
+servicio en altas horas de la noche de (11 pm a 3 am) desea medir la satisfacción de sus pasajeros a dicha
+hora, por ello encuesta a una muestra de 31 usuarios y se les pregunta sobre el tiempo que esperan en el
+paradero hasta que llegue un autobús de la línea 40. Los resultados se muestran a continuación.
+Tiempo
+[0,10[
+[10,20[
+[20,30[
+[30,40[
+[40,50[
+fi
+3
+6
+7
+12
+3
+a. Indique la variable y le tipo de variable.
+b. Se sabe además que la gerencia de la Línea 40 ha establecido que un tiempo de espera en promedio de
+más 28 minutos se considera un mal indicador para la empresa y se sancionará a todos los conducto-
+res. ¿Se sancionará a los conductores? Justiﬁque su respuesta.
+c. ¿Cuál es el tiempo más frecuente de espera?
+d. ¿A partir de que minuto se encuentra el 50% de los usuarios con mayores tiempos de espera a los buses
+de la línea 40?
+TAREA DOMICILIARIA
+1. El promedio mínimo para aprobar una asignatura es 12. Si un estudiante obtiene las siguientes notas 13;5;
+14; 19;5; 12; 9; 8; 11; 5; 12 en los trabajos mensuales de la asignatura en cuestión. ¿El estudiante fue aproba-
+do? Justiﬁque su respuesta. (Antes de responder debe indicar la variable)
+2. Una empresa que se dedica a preparar dietas proyecta lanzar al mercado una dieta rigurosa. Los empleados
+de la compañía se presentaron como voluntarios para dicha dieta. Se realizó un muestreo de 45 emplea-
+dos elegidos aleatoriamente. Los resultados del chequeo de los pesos (en kg.) se muestran en el siguiente
+histograma:
+UTP Sede Arequipa
+9
+Guia 02
+MEDIDAS DE TENDENCIA CENTRAL
+¿Cuál es el peso más frecuente de los empleados? (Antes de responder debe indicar la variable)
+3. Millones de estadounidenses trabajan para sus empresas desde sus hogares. A continuación se presenta una
+muestra de datos que dan las edades de estas personas que trabajan desde sus hogares.
+18, 20, 46, 25, 48, 40, 36, 25, 27, 33, 28.
+Por estudios anteriores se sabe que la edad mediana de la población de todos los adultos es 36 años. Calcule
+la edad mediana de la muestra para decir si las personas que trabajan desde sus hogares tienden a ser más
+jóvenes o más viejos que la población de todos los adultos. (Antes debe indicar la variable)
+UTP Sede Arequipa
+10
+Guia 02
+Material Didáctico de Estadística
+ESCUELA SUPERIOR TEPEJI
+ING INDUSTRIAL: LUIS REY RUIZ RAMIREZ
+25/06/2020
+UNIDAD III: MEDIDAS DE TENDENCIA CENTRAL 
+TEMAS: 
+❑INTRODUCCION
+❑CONCEPTO
+❑MEDIA ARITMETICA
+❑MEDIANA
+Datos del tema:
+En este ejercicio integrador se aplican conocimientos de la unidad III MEDIDAS DE TENDENCIA
+CENTRAL
+Temas: 
+✓INTRODUCCION
+✓CONCEPTO
+✓MEDIA ARITMETICA
+✓MEDIANA
+Objetivo general: Identificar, calcular y comparar, las medidas de tendencia central para datos 
+desagrupados y agrupados. 
+Aprendizaje esperado: 
+• Obtener la media aritmética de datos agrupados y no agrupados. 
+• Obtener la mediana de datos agrupados y no agrupados. 
+Competencias genéricas a desarrollar:
+1. Construye e interpreta modelos matemáticos mediante la aplicación de procedimientos aritméticos,
+algebraicos, geométricos y variacionales, para la comprensión y análisis de situaciones reales, hipotéticas o
+formales.
+2. Formula y resuelve problemas matemáticos, aplicando diferentes enfoques.
+3. Explica e interpreta los resultados obtenidos mediante procedimientos matemáticos y los contrasta con
+modelos establecidos o situaciones reales.
+4. Argumenta la solución obtenida de un problema, con métodos
+numéricos, gráficos, analíticos o variacionales, mediante el lenguaje verbal, matemático y el uso de las
+tecnologías de la información y la comunicación.
+5. Analiza las relaciones entre dos o más variables de un proceso social o natural para determinar o estimar su
+comportamiento.
+6. Cuantifica, representa y contrasta experimental o matemáticamente las magnitudes del espacio y las
+propiedades físicas de los objetos que lo rodean.
+7. Elige un enfoque determinista o uno aleatorio para el estudio de un proceso o fenómeno, y argumenta su
+pertinencia.
+8. Interpreta tablas, gráficas, mapas, diagramas y textos con símbolos matemáticos y científicos.
+Resumen
+El presente material didáctico tiene como objetivo facilitar la
+enseñanza y el aprendizaje dentro del ambiente educativo de la
+asignatura
+de
+Estadística
+para
+facilitar
+la
+adquisición
+de
+conceptos, habilidades, actitudes y destrezas en la en Educación
+Media Superior de la Escuela Superior de Tepeji del Rio.
+Este trabajo de material de apoyo que se presenta es de gran
+ayuda
+para
+que
+los
+alumnos
+pongan
+en
+práctica
+sus
+conocimientos adquiridos de la materia en cuestión y para que
+los docentes que la imparten puedan utilizar el presente material
+para evaluarlos y también para detectar áreas de oportunidad
+que puedan tener los alumnos.
+Palabras clave:  Enseñanza, Material,  Conocimientos, Estadística, Practica. 
+Abstract
+This teaching material aims to facilitate teaching and learning in
+the educational environment of the subject of Statistics to facilitate
+the acquisition of concepts, skills, attitudes and skills in Higher
+Secondary Education at the Tepeji del Río Higher School.
+This work of support material that is presented is of great help for
+the students to put into practice their acquired knowledge of the
+matter in question and so that the teachers who teach can use
+this material to evaluate and also to detect areas of opportunity
+that students may have.
+Key words: Teaching, Material, Knowledge, Statistics, Practice.
+Introducción
+Son
+medidas
+estadísticas
+que
+se
+usan para describir como se puede
+resumir la localización de los datos.
+Ubican
+e
+identifican
+el
+punto
+alrededor del
+cual se centran los
+datos.
+Las
+medidas
+de
+tendencia
+central nos indican hacia donde se
+inclinan o se agrupan más los datos.
+Las más utilizadas son: la media, la
+mediana y la moda.
+1. Mostrar en qué lugar se ubica el elemento promedio o típica del grupo. 
+2. Sirve como un método para comparar o interpretar cualquier valor en relación con 
+el puntaje central o típico.
+3. Sirve como un método para comparar el valor adquirido por una misma variable en 
+dos diferentes ocasiones. 
+4. Sirve como un método para comparar los resultados medios obtenidos por dos o más 
+grupos.
+El propósito de las medidas de tendencia central son: 
+Es conveniente resumir la información con un solo
+numero. Este numero que para tal fin, suele situarse
+hacia
+el
+centro
+de
+la
+distribución
+de
+datos
+es
+denominado
+medida
+de
+tendencia
+central
+o
+centralización.
+Concepto
+MEDIA O MEDIA ARITMÉTICA
+• Es el valor obtenido de la suma de todos los datos/valores dividida
+entre el numero de datos sumados. Es sacar o realizar el
+promedio de los datos.
+a)
+Para datos desagrupados.
+x̄ =
+σ 𝑥𝑖
+𝑁
+x̄: Media aritmética
+∑: Sumatoria
+𝑥𝑖
+: Datos
+𝑥1, … 𝑥𝑛: Datos
+N : Total de datos.
+Ejemplo:
+a)
+5,8,3,6,9,14
+x̄ = 5 + 8 + 3 + 6 + 9 + 14
+6
+= 7.5
+b) Para datos agrupados.
+x̄ =
+𝑓𝑖∗𝑥𝑖
+𝑁
+∑: Sumatoria.
+fi: Frecuencia
+xi: Marca de clase 
+(se calcula por la  suma de L.I +L.S entre 2) 
+N: Total de datos. 
+Ejemplo
+I.C
+L.I
+L.S
+fi
+xi
+fi*xi
+3
+5
+2
+4
+8
+6
+8
+10
+7
+70
+9
+11
+12
+10
+120
+12
+14
+9
+13
+117
+15
+17
+7
+16
+112
+40
+427
+x̄ = 427
+40 = 10.675
+EJERCICIOS
+1)
+Se desea estimar el rendimiento promedio de las llantas de cierta 
+marca, para ello se tomarán los siguientes datos. 
+156000
+242000
+323000
+473000
+2)
+Los siguientes son los puntajes de un grupo de adolescentes en un test
+de Agudeza Visual: 25, 12, 15, 23, 24, 39, 13, 31, 19, 16.
+Calcule la media
+7.3
+10.0
+5.4
+9.3
+7.5
+9.1
+8.5
+8.9
+9.2
+10.0
+3)
+El profesor de la materia de estadística desea conocer el promedio de las 
+notas finales de 10 alumnos de la clase. Las notas de los alumnos son:
+¿Cuál es el promedio de notas de los alumnos de la clase?
+Media para datos desagrupados
+Media para datos agrupados
+1) Se encuestan a 55 alumnos para saber cuánto se
+tardan en minutos para llegar a la escuela.
+Calcule el tiempo promedio que se hacen en
+llegar
+a la escuela.
+IC
+L I
+L S
+Fi
+16
+20
+5
+21
+25
+17
+26
+30
+16
+31
+35
+7
+36
+40
+4
+41
+45
+4
+46
+50
+1
+51
+53
+1
+2) Calcula, por el procedimiento aprendido, la
+media aritmética de los puntajes obtenidos en
+una prueba de ingreso a la universidad de los
+212 alumnos de un colegio, considerando la
+siguiente distribución:
+Puntaje
+L I 
+L S
+Frecuenc
+ia
+350
+399
+4
+400
+449
+6
+450
+499
+9
+500
+549
+20
+550
+599
+31
+600
+649
+80
+650
+699
+42
+700
+749
+10
+750
+799
+8
+800
+849
+2
+212
+MEDIANA
+• Representa el valor de la variable de posición central.
+𝑀𝑒= 𝑁+1
+2
+a) Datos desagrupados:
+1.- Desagrupados nones
+Ejemplo: 8,9,5,6,7,3,4. 
+Ordenar de forma ascendente. 
+3,4,5,6,7,8,9. 
+Me = 7 + 1 / 2 = 4 Posición       
+Me = 6
+2.- Desagrupados pares
+Ejemplo: 25,20,19,17,15,21,18,14,12,22. 
+Ordenados: 12,14,15,17,             ,20,21,22,25
+Me = 10 + 1 / 2 = 5.5 Posición 
+Me = 18 + 19 / 2 = 18.5           
+b) Datos agrupados
+𝑀𝑒= 𝐿𝑉𝐼+
+𝑁
+2 −σ 𝑓𝑎𝑎
+𝐹𝑚𝑒𝑑
+∗𝐶
+Me : Mediana
+LVI: Límite verdadero inferior de la clase mediana
+N: Total de datos
+∑faa: Sumatoria de la frecuencia acumulada anterior a la
+clase mediana
+F med: Frecuencia de clase mediana
+C: Amplitud de clase
+𝑋= 𝑃𝑜𝑠𝑖𝑐𝑖ó𝑛= 55 + 1
+2
+= 28
+Ejemplo
+Intervalos.    Frecuencia 
+F Acumulada
+16-20
+5
+5
+21-25
+17
+22
+26-30
+16
+38
+31-35
+7
+45
+36-40
+4
+49
+41-45
+4
+53
+46-50
+1
+54
+51-55
+1
+55
+Total. 55
+𝑀𝑒= 25.5 +
+55
+2 −22
+16
+∗5
+Me=  27.21
+C : 5
+EJERCICIOS
+a)  
+2
+4
+7
+8
+2
+5
+9
+b)  
+6
+8
+7
+5
+3
+7
+1) De las siguientes series de datos encontrar 
+la mediana de datos desagrupados:
+Mediana para datos desagrupados
+4 1 2 3 4 2 2 1 5 5 3
+2) Encontrar la mediana para los siguientes
+datos. Nota que la cantidad de elementos en la
+muestra es 11 (impar).
+3)
+Modifiquemos
+el
+ejemplo
+anterior eliminando el último dato.
+Encontrar la mediana.
+4 1 2 3 4 2 2 1 5 5
+Mediana para datos agrupados
+1) Determina la mediana de las estaturas de
+los estudiantes de Economía, considerando los
+datos agrupados que aparecen en la siguiente
+tabla:
+2) Determina la mediana de los puntajes de
+una prueba de Estadística, a partir de los datos
+no agrupados construir la tabla de distribución
+de frecuencias.
+Intervalo
+Frecuencia
+1.65--1.69
+6
+1.70--1.74
+12
+1.75--1.79
+30
+1.80--1.84
+22
+1.85--1.89
+8
+1.90--1.94
+2
+80
+61
+70
+77
+82
+63
+75
+83
+62
+67
+83
+67
+80
+77
+85
+83
+76
+83
+67
+78
+76
+72
+80
+83
+72
+84
+71
+77
+82
+79
+83
+66
+88
+68
+74
+84
+75
+73
+75
+83
+84
+87
+64
+83
+72
+87
+77
+63
+72
+84
+78
+INSTRUMENTO DE EVALUACIÓN PARA EJERCICIOS 
+CRITERIO
+90-100
+80-89
+70-79
+60-69
+MODELO MATEMÁTICO
+Lee y entiende el enunciado de
+un problema y el proceso para
+su resolución; analiza los datos
+e identifica la estrategia más
+adecuada para su resolución.
+Ordena los datos, realiza las
+operaciones
+y
+resuelve
+el
+problema; relee el enunciado y
+comprueba el resultado.
+Lee
+comprensivamente
+el
+enunciado
+de
+un
+problema,
+analiza los datos que contiene,
+deduce
+las
+relaciones
+entre
+ellos y elige la estrategia para
+solucionarlo; organiza los datos,
+realiza
+las
+operaciones
+necesarias
+y
+resuelve
+el
+problema.
+Comprende
+parcialmente
+la
+información
+contenida
+en
+el
+enunciado de un problema de
+requiere apoyos para establecer
+relaciones entre los datos, elegir
+la estrategia para solucionarlo o
+llevar a cabo las operaciones
+necesarias para su resolución.
+No
+comprende
+la
+información
+contenida en el enunciado de un
+problema
+requiere apoyos para
+que
+le
+expliquen
+qué
+hacer
+y
+como relacionar los datos, se le
+dificulta elegir la estrategia para
+solucionarlo o llevar a cabo las
+operaciones necesarias para su
+resolución.
+PROCEDIMIENTOS
+ARITMETICOS
+Y
+VARIACIONALES
+Demuestra
+los
+conocimientos
+respecto
+de
+los
+conceptos
+matemáticos
+utilizados
+que
+contribuyen
+a
+la
+solución
+de
+problemas,
+utiliza
+estrategias
+eficientes y efectivas en la solución.
+La
+explicación
+demuestra
+conocimiento sustancial de los
+conceptos
+matemáticos,
+es
+entendible
+el
+procedimiento,
+utiliza estrategias efectivas en la
+solución.
+La
+explicación
+demuestra
+deficiencias
+en
+los
+conocimientos de los conceptos
+matemáticos, no es entendible el
+procedimiento,
+en
+algunos
+casos
+utiliza
+estrategias
+efectivas en la solución.
+La
+explicación
+demuestra
+conocimiento muy limitado de los
+conceptos matemáticos, utiliza la
+forma
+inadecuada
+los
+procedimientos,
+no
+utiliza
+estrategias efectivas de solución.
+DISEÑO DE GRÁFICAS,
+DIAGRAMAS, TABLAS O
+DIBUJOS.
+Comprende
+y
+utiliza
+de
+forma correcta los términos
+que
+indican
+posiciones
+espaciales
+situando
+elementos;
+identifica
+y
+dibuja otros a partir de la
+descripción de su posición.
+Identifica
+la
+posición
+de
+un
+objeto en el espacio y utiliza
+correctamente los términos de
+izquierda, derecha, arriba, abajo,
+etc., para describir la situación
+de distintos elementos.
+Identifica la posición de un
+objeto en el espacio y no
+utiliza
+correctamente
+los
+términos izquierda, derecha,
+arriba,
+abajo,
+etc.,
+para
+describir
+la
+situación
+de
+distintos elementos.
+No identifica la posición de un
+objeto
+en
+el
+espacio
+y
+no
+utiliza
+correctamente
+los
+términos
+izquierda,
+derecha,
+arriba,
+abajo,
+etc.,
+para
+describir
+la
+situación
+de
+distintos elementos.
+ORTOGRAFíA
+Y
+REDACCIÓN
+Redacta sin faltas de ortografía y
+demuestra un orden
+de ideas
+lógico
+y
+coherente.
+Hace
+las
+referencias de los recursos que
+utiliza respetando el derecho de
+autor.
+Redacta con máximo 3 faltas
+de ortografía y demuestra un
+orden
+de
+ideas
+lógico
+y
+coherente. Hace referencias
+de
+los
+recursos
+utilizados
+respetando
+el
+derecho
+de
+autor.
+Redacta con más de 3 faltas
+de ortografía o no demuestra
+un orden de ideas lógico. No
+hace
+referencia
+de
+los
+recursos utilizados.
+No cumple con los elementos
+solicitados en la actividad ni
+en el formato. Utiliza textos
+publicados
+sin
+hacer
+referencia del autor.
+ENTREGA
+Demuestra
+que
+considero
+el
+contenido de actividad, utiliza el
+formato establecido, entrega en
+tiempo la actividad completa
+Demuestra
+que
+considero
+de
+forma parcial el contenido de la
+actividad,
+utiliza
+el
+formato
+establecido y entrega en tiempo
+la actividad completa.
+Denota omisión del contenido
+de la actividad, utiliza el formato
+establecido,
+pero
+la
+actividad
+está incompleta.
+No
+cumple
+con
+los
+elementos
+solicitados en la actividad ni en el
+formato. No entrega a tiempo la
+actividad.
+Las medidas de Tendencia Central son empleadas para resumir a los conjuntos de
+datos que serán sometidos a un estudio estadístico, se les llama medidas de
+tendencia central porque general mente la acumulación más alta de datos se
+encuentra en los valores intermedios. Estas medidas son utilizadas con gran
+frecuencias
+como
+medidas
+descriptivas
+de
+poblaciones
+o
+muestras.
+Las mas empleadas:
+1 Media – También llamada promedio o media, de un conjunto infinito de números es
+el valor característico de una serie de datos cuantitativos, objeto de estudio.
+2 Mediana – Representa el valor de la variable que deja por debajo de sí a la mitad
+de
+los
+datos
+en
+un
+conjunto
+ordenados
+de
+menor
+a
+mayor.
+Referencias bibliográficas
+Fuenlabrada S. (2013). Probabilidad y Estadística. México: McGraw-Hill. 
+Sánchez, S. E. Insunsa (2014). Probabilidad y estadística. México: Patria 
+Garza. C. (2012) Probabilidad y estadística. México: Umbral. 
